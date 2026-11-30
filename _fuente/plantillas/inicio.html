@@ -1708,7 +1708,7 @@ section:hover>.wrap>.intro-row .section-kicker{letter-spacing:.18em}
   p,li,a,button,h1,h2,h3,h4{overflow-wrap:break-word}
   a,button,[role="button"],summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
   a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(0,200,255,.8)!important;outline-offset:3px!important}
-  section[id]{scroll-margin-top:84px}
+  section[id], .course-card[id]{scroll-margin-top:calc(var(--sticky-stack-height, 84px) + 14px)}
   .wrap{width:calc(100% - 2 * var(--kubiq-mobile-gutter))!important;max-width:100%!important}
   .section,.schedule-section,.faq-section,.final-cta,.certificate-section,.kids-showcase,.v78-reviews{padding-top:clamp(42px,9vw,64px)!important;padding-bottom:clamp(42px,9vw,64px)!important}
   .section-intro{margin-bottom:22px!important}
@@ -2031,20 +2031,25 @@ footer .footer-bottom-links a:focus-visible{
     display: flex !important;
   }
 }
-</style><meta name="description" content="Academia online de programación para niños y jóvenes de 8 a 17 años. Clases en vivo de Scratch, Roblox Studio y Python, en grupos pequeños de 4 a 8 estudiantes."/>
+</style><meta name="description" content="Academia online de programación para niños y jóvenes de 8 a 17 años. Clases en vivo de Scratch, Roblox Studio, Python e Inteligencia Artificial, en grupos pequeños de hasta 10 estudiantes."/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="KUBIQ ACADEMY"/>
 <meta property="og:locale" content="es_EC"/>
 <meta property="og:title" content="KUBIQ ACADEMY | Aprende a crear con tecnología"/>
-<meta property="og:description" content="Clases online en vivo de Scratch, Roblox Studio y Python para niños y jóvenes. Grupos pequeños, proyectos creativos y acompañamiento docente."/>
+<meta property="og:description" content="Clases online en vivo de Scratch, Roblox Studio, Python e Inteligencia Artificial para niños y jóvenes. Grupos pequeños, proyectos creativos y acompañamiento docente."/>
 <meta property="og:url" content="https://vanesalazarp17.github.io/kubiq/"/>
+<meta property="og:image" content="https://vanesalazarp17.github.io/kubiq/imagenes/hero-kid-atom-integrated.jpg"/>
+<meta name="twitter:image" content="https://vanesalazarp17.github.io/kubiq/imagenes/hero-kid-atom-integrated.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="KUBIQ ACADEMY | Aprende a crear con tecnología"/>
-<meta name="twitter:description" content="Clases online en vivo de Scratch, Roblox Studio y Python para niños y jóvenes. Grupos pequeños, proyectos creativos y acompañamiento docente."/>
+<meta name="twitter:description" content="Clases online en vivo de Scratch, Roblox Studio, Python e Inteligencia Artificial para niños y jóvenes. Grupos pequeños, proyectos creativos y acompañamiento docente."/>
 <link rel="canonical" href="https://vanesalazarp17.github.io/kubiq/"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vanesalazarp17.github.io/kubiq/#organization","name":"KUBIQ ACADEMY","url":"https://vanesalazarp17.github.io/kubiq/","logo":"https://vanesalazarp17.github.io/kubiq/imagenes/kubiq-logo-header.png","description":"Academia online de programación para niños y jóvenes de 8 a 17 años. Clases en vivo de Scratch, Roblox Studio y Python, en grupos pequeños de 4 a 8 estudiantes.","sameAs":[]},{"@type":"WebSite","@id":"https://vanesalazarp17.github.io/kubiq/#website","url":"https://vanesalazarp17.github.io/kubiq/","name":"KUBIQ ACADEMY","inLanguage":"es","publisher":{"@id":"https://vanesalazarp17.github.io/kubiq/#organization"}},{"@type":"EducationalOrganization","@id":"https://vanesalazarp17.github.io/kubiq/#academy","name":"KUBIQ ACADEMY","url":"https://vanesalazarp17.github.io/kubiq/","description":"Academia online de programación para niños y jóvenes de 8 a 17 años. Clases en vivo de Scratch, Roblox Studio y Python, en grupos pequeños de 4 a 8 estudiantes.","areaServed":["Ecuador","Latinoamérica"],"educationalLevel":"Educación extracurricular para niños y jóvenes","audience":{"@type":"PeopleAudience","suggestedMinAge":8,"suggestedMaxAge":17},"provider":{"@id":"https://vanesalazarp17.github.io/kubiq/#organization"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://vanesalazarp17.github.io/kubiq/#organization","name":"KUBIQ ACADEMY","url":"https://vanesalazarp17.github.io/kubiq/","logo":"https://vanesalazarp17.github.io/kubiq/imagenes/kubiq-logo-header.png","description":"Academia online de programación para niños y jóvenes de 8 a 17 años. Clases en vivo de Scratch, Roblox Studio, Python e Inteligencia Artificial, en grupos pequeños de hasta 10 estudiantes.","sameAs":[]},{"@type":"WebSite","@id":"https://vanesalazarp17.github.io/kubiq/#website","url":"https://vanesalazarp17.github.io/kubiq/","name":"KUBIQ ACADEMY","inLanguage":"es","publisher":{"@id":"https://vanesalazarp17.github.io/kubiq/#organization"}},{"@type":"EducationalOrganization","@id":"https://vanesalazarp17.github.io/kubiq/#academy","name":"KUBIQ ACADEMY","url":"https://vanesalazarp17.github.io/kubiq/","description":"Academia online de programación para niños y jóvenes de 8 a 17 años. Clases en vivo de Scratch, Roblox Studio, Python e Inteligencia Artificial, en grupos pequeños de hasta 10 estudiantes.","areaServed":["Ecuador","Latinoamérica"],"educationalLevel":"Educación extracurricular para niños y jóvenes","audience":{"@type":"PeopleAudience","suggestedMinAge":8,"suggestedMaxAge":17},"provider":{"@id":"https://vanesalazarp17.github.io/kubiq/#organization"}}]}</script>
 <style id="kubiq-mission-accordion">
+.creator-quiz-options form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.creator-quiz-options input{min-width:0;color:#0b1b4d}
+.creator-quiz-result img[hidden]{display:none!important}
 .mission-accordion{display:grid;gap:12px;margin:28px 0 16px}
 .mission-item{overflow:hidden;border:1px solid #b7caff;border-radius:20px;background:linear-gradient(155deg,#fff,#eef4ff);color:#0b1b4d}
 .mission-item summary{display:grid;grid-template-columns:84px minmax(0,1fr) 42px;grid-template-areas:"arte titulo control";align-items:center;gap:14px;padding:14px 22px;cursor:pointer;list-style:none}
@@ -2071,10 +2076,15 @@ footer .footer-bottom-links a:focus-visible{
   .mission-content{padding:0 14px 15px}
 }
 </style>
-</head>
+<link rel="stylesheet" href="scripts/student-access.css">
+<style>
+.quiz-chooser{display:grid;gap:12px;margin-bottom:20px}.quiz-chooser-title{font-size:1.2rem;font-weight:850;color:#0b1b4d;margin:0}.quiz-mode-card{display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:12px;width:100%;text-align:left;padding:15px 14px;border:1px solid #dce4f9;border-radius:16px;background:white;color:#13214b;font:inherit;cursor:pointer}.quiz-mode-card:hover,.quiz-mode-card:focus-visible{background:#f4f0ff;border-color:#8056ec;outline:2px solid #8056ec;outline-offset:2px}.quiz-mode-card>span:first-child{font-size:25px;background:#f1ecff;border-radius:12px;display:grid;place-items:center;height:42px}.quiz-mode-card strong,.quiz-mode-card small{display:block}.quiz-mode-card strong{font-weight:850;line-height:1.3}.quiz-mode-card small{color:#657394;font-size:.8rem;margin-top:4px}.quiz-chooser-note{font-size:.8rem;color:#657394;margin:0;line-height:1.5}.quiz-other{width:100%;margin-top:12px;background:#eee8ff;color:#4d2bc1;text-align:center}.creator-quiz [hidden]{display:none!important}
+</style><style>
+.hub-showcase{padding:clamp(55px,8vw,100px) 0;background:radial-gradient(ellipse at 85% 12%,#e8e4ff 0,transparent 60%),linear-gradient(135deg,#f6faff,#fff);overflow:hidden}.hub-showcase-inner{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center;gap:clamp(28px,4vw,58px)}.hub-showcase-copy .section-title{font-size:clamp(30px,3.5vw,49px);line-height:1.13;margin:13px 0 24px}.hub-showcase-copy>p{font-size:clamp(15px,1.4vw,18px);line-height:1.75;color:#526187;margin:0 0 18px}.hub-showcase-copy strong{color:#5134c4}.hub-showcase-message{padding:16px 19px;border-left:4px solid #00c8ff;border-radius:0 14px 14px 0;font-weight:850!important;background:#eef0ff;color:#0b1b4d!important}.hub-showcase-figure{margin:0;min-width:0;overflow:hidden;background:white;border:1px solid #dcdff5;border-radius:22px;box-shadow:0 24px 65px #27245e20}.hub-showcase-window{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;color:#657397;font-size:12px;font-weight:800;border-bottom:1px solid #e9edf8}.hub-showcase-dots{display:flex;gap:6px}.hub-showcase-dots i{width:9px;height:9px;border-radius:50%;background:#d3c6ff}.hub-showcase-dots i:first-child{background:#00c8ff}.hub-showcase-dots i:last-child{background:#8d65fa}.hub-showcase-figure img{display:block;width:100%;height:auto}.hub-showcase-figure figcaption{padding:11px 16px;text-align:center;font-size:12px;color:#637298;line-height:1.4}@media(max-width:850px){.hub-showcase-inner{grid-template-columns:1fr}.hub-showcase-figure{max-width:680px;margin:0 auto;width:100%}.hub-showcase-copy .section-title{max-width:24ch}}
+</style><link rel="stylesheet" href="scripts/footer-privacy.css"></head>
 <body><a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 <div class="site-sticky-shell" id="siteStickyShell">
-<aside aria-label="Próximas cohortes KUBIQ: inicio en febrero de 2027" class="launch-banner v80-launch-banner" id="launchBanner"><div class="v80-launch-copy"><span class="v80-launch-kicker">NUEVAS COHORTES KUBIQ</span><strong>¡Nuevos grupos en preparación! Tu próxima aventura empieza creando.</strong><p>Explora Scratch, Roblox Studio y Python y encuentra tu próximo proyecto.</p><span class="v80-launch-date cohort-date-highlight">Iniciamos en febrero de 2027</span></div><a class="v80-launch-cta" href="#cursos">Explorar cursos</a><button aria-label="Cerrar anuncio" class="launch-banner-close" type="button">×</button></aside>
+<aside aria-label="Próximas cohortes KUBIQ: inicio previsto en marzo de 2027" class="launch-banner v80-launch-banner" id="launchBanner"><div class="v80-launch-copy"><span class="v80-launch-kicker">NUEVAS COHORTES KUBIQ</span><strong>¡Nuevos grupos en preparación! Tu próxima aventura empieza creando.</strong><p>Explora Scratch, Roblox Studio, Python e Inteligencia Artificial y encuentra tu próximo proyecto.</p><span class="v80-launch-date cohort-date-highlight">Inicio previsto: marzo de 2027</span></div><a class="v80-launch-cta" href="#cursos">Explorar cursos</a><button aria-label="Cerrar anuncio" class="launch-banner-close" type="button">×</button></aside>
 <div class="topline"></div>
 <header>
 <div class="wrap nav">
@@ -2084,6 +2094,7 @@ footer .footer-bottom-links a:focus-visible{
 <button aria-controls="nav-links" aria-expanded="false" aria-label="Abrir menú" class="menu-btn">☰</button>
 <nav aria-label="Navegación principal" class="nav-links" id="nav-links"><a href="#propuesta">Nuestra esencia</a><a href="#cursos">Catálogo de cursos</a><a href="#metodologia">Nuestra propuesta</a><a href="#contacto">Contáctanos</a></nav>
 </div>
+<div class="student-access"><a href="acceso-estudiantes.html">¿Ya eres estudiante? <strong>Inicia sesión →</strong></a></div>
 </header>
 </div>
 <main id="contenido-principal">
@@ -2099,9 +2110,9 @@ footer .footer-bottom-links a:focus-visible{
 <a class="btn btn-ghost" href="#cursos">Ver los cursos <span aria-hidden="true">↘</span></a>
 </div>
 <div class="hero-note"><span aria-hidden="true" class="community-dot"></span>Clases en vivo · Grupos pequeños · Proyectos creativos</div>
-<div aria-label="Clases personalizadas en grupos pequeños de 4 a 8 estudiantes" class="small-group-highlight">
+<div aria-label="Clases personalizadas en grupos pequeños de hasta 10 estudiantes" class="small-group-highlight">
 <span aria-hidden="true" class="small-group-icon">✦</span>
-<div><strong>Aprendizaje personalizado</strong><span>Clases en vivo · Grupos de 4 a 8 estudiantes</span></div>
+<div><strong>Aprendizaje personalizado</strong><span>Clases en vivo · Grupos de hasta 10 estudiantes</span></div>
 </div>
 </div>
 <div aria-hidden="true" class="hero-art hero-atom-scene"></div>
@@ -2157,31 +2168,39 @@ footer .footer-bottom-links a:focus-visible{
 <div class="creator-quiz-intro">
 <span class="quiz-kicker">TU PRÓXIMA AVENTURA</span>
 <h3 id="creator-quiz-title">¿Qué tipo de creador llevas dentro?</h3>
-<p>Responde tres preguntas rápidas y descubre qué ruta puede inspirar tu próximo proyecto.</p>
+<p>Cada creador tiene una forma distinta de aprender. Explora tus intereses y combina tu perspectiva con la de tu familia para descubrir la ruta que más te inspira.</p>
 <img alt="Niño creador de KUBIQ aprendiendo programación" class="creator-quiz-kid" height="500" loading="lazy" src="imagenes/kubiq-nino-creador-v156.gif" width="500"/>
 </div>
 <div class="creator-quiz-panel">
-<div aria-label="Progreso del test" class="creator-quiz-progress"><span class="creator-quiz-progress-fill" data-quiz-progress=""></span></div>
-<div class="creator-quiz-step-label" data-quiz-step-label="">Pregunta 1 de 3</div>
-<div class="creator-quiz-question" data-quiz-question="">¿Qué te gustaría crear?</div>
-<div class="creator-quiz-options" data-quiz-options="">
-<button class="creator-quiz-option" data-route="scratch" type="button">Un videojuego con personajes e historias</button>
-<button class="creator-quiz-option" data-route="roblox" type="button">Un mundo 3D que otros puedan explorar</button>
-<button class="creator-quiz-option" data-route="python" type="button">Un programa que resuelva un reto</button>
-<button class="creator-quiz-option" data-route="ia" type="button">Un proyecto que aprenda a reconocer objetos</button>
+<div class="quiz-chooser" data-quiz-chooser="">
+<p class="quiz-chooser-title">¿Quién responde?</p>
+<button type="button" class="quiz-mode-card" data-quiz-mode="child"><span aria-hidden="true">🚀</span><span><strong>Soy estudiante</strong><small>Descubre qué te gustaría crear.</small></span><span aria-hidden="true">→</span></button>
+<button type="button" class="quiz-mode-card" data-quiz-mode="parent"><span aria-hidden="true">💜</span><span><strong>Soy padre, madre o representante</strong><small>Comparte tus observaciones y objetivos.</small></span><span aria-hidden="true">→</span></button>
+<p class="quiz-chooser-note">Pueden responder ambos cuestionarios para obtener una orientación conjunta.</p>
 </div>
+<div aria-label="Progreso del test" class="creator-quiz-progress"><span class="creator-quiz-progress-fill" data-quiz-progress=""></span></div>
+<div class="creator-quiz-step-label" data-quiz-step-label="">Elige cómo quieres comenzar</div>
+<div class="creator-quiz-question" data-quiz-question="" tabindex="-1">¿Qué edad tiene el estudiante?</div>
+<div class="creator-quiz-options" data-quiz-options=""></div>
+<script type="application/json" id="kubiq-recommendation-data">{{datosRecomendador}}</script>
+<noscript><p><a href="#cursos">Consulta el catálogo de cursos</a> y elige según la edad y los requisitos de cada nivel.</p></noscript>
 <div aria-live="polite" class="creator-quiz-result" data-quiz-result="" hidden="">
 <img alt="Logo del programa recomendado" data-quiz-logo="" loading="lazy" src="imagenes/course-scratch-inicial.gif"/>
-<div><span class="quiz-kicker">TU RUTA SUGERIDA</span><h4 data-quiz-result-title=""></h4><p data-quiz-result-copy=""></p><a class="btn btn-primary" data-quiz-result-link="" href="programas/scratch/index.html">Explorar programa</a></div>
+<div><span class="quiz-kicker">TU RUTA SUGERIDA</span><h4 data-quiz-result-title="" tabindex="-1"></h4><p data-quiz-result-copy=""></p><a class="btn btn-primary" data-quiz-result-link="" href="programas/scratch/index.html">Explorar programa</a></div>
 </div>
-<div class="creator-quiz-controls"><button class="quiz-reset" data-quiz-reset="" hidden="" type="button">Volver a empezar</button><span>Es una orientación inicial; la edad y los conocimientos previos ayudan a elegir el nivel.</span></div>
+<button class="creator-quiz-option quiz-other" type="button" data-quiz-other="" hidden="">Completar el otro cuestionario →</button><div class="creator-quiz-controls"><button class="quiz-reset" type="button" data-quiz-back="" hidden="">← Volver</button><button class="quiz-reset" data-quiz-reset="" hidden="" type="button">Volver a empezar</button><span>Es una orientación inicial; la edad y los conocimientos previos ayudan a elegir el nivel.</span></div>
 </div>
 </div><p class="v78-age-note">Las edades son orientativas. Para recomendar un nivel avanzado, confirmamos los conocimientos previos del estudiante.</p>
 </div>
 </section>
+<section class="hub-showcase" id="learning-hub" aria-labelledby="hub-showcase-title">
+<div class="wrap hub-showcase-inner">
+<div class="hub-showcase-copy"><span class="section-kicker">TECNOLOGÍA EDUCATIVA PROPIA</span><h2 class="section-title display" id="hub-showcase-title">Una plataforma creada para aprender, crear y crecer.</h2><p>Con <strong>KUBIQ Learning Hub</strong>, nuestra propia plataforma educativa, tus hijos viven experiencias interactivas, desarrollan proyectos tecnológicos y descubren todo lo que son capaces de crear.</p><p>Y tú puedes acompañar su progreso, conocer sus logros y observar cómo evolucionan sus habilidades.</p><p class="hub-showcase-message">Ellos disfrutan aprendiendo. Tú tienes la tranquilidad de ver sus avances.</p></div>
+<figure class="hub-showcase-figure"><div class="hub-showcase-window"><span class="hub-showcase-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>KUBIQ Learning Hub</span></div><img src="imagenes/kubiq-learning-hub-cursos.png?v=40" width="2160" height="1185" alt="Vista ilustrativa de la plataforma educativa propia de KUBIQ, con tarjetas de cursos, mis actividades, calendario, creaciones y logros" loading="lazy"><figcaption>Vista ilustrativa del espacio del estudiante en Learning Hub.</figcaption></figure>
+</div></section>
 <section aria-labelledby="progress-teaser-title" class="v74-progress-teaser">
 <div class="wrap v74-progress-inner">
-<div class="v74-progress-copy"><span class="section-kicker">3 / KUBIQ PROGRESS</span><h2 id="progress-teaser-title">No solo aprende: puede mostrar lo que sabe hacer.</h2><p>Observamos cómo aplica sus conocimientos, qué logra construir y cómo mejora sus proyectos con la orientación del docente.</p><div class="v81-progress-action"><a class="btn btn-primary" href="kubiq-progress.html">Así acompañamos su progreso</a></div></div>
+<div class="v74-progress-copy"><span class="section-kicker">3 / KUBIQ PROGRESS</span><h2 id="progress-teaser-title">No solo te contamos que tu hijo está aprendiendo. Te lo mostramos.</h2><p>Con KUBIQ Learning Hub podrás acompañar su evolución, descubrir sus creaciones, conocer las habilidades que desarrolla y recibir retroalimentación de sus profesores.</p><div class="v81-progress-action"><a class="btn btn-primary" href="kubiq-progress.html">Así acompañamos su progreso</a></div></div>
 <div class="v74-progress-art v81-progress-gif-wrap"><img alt="Mascota KUBIQ junto al mensaje Aprendizaje en acción: crear, probar y mejorar" height="240" loading="lazy" src="imagenes/kubiq-progress-aprendizaje.gif" width="700"/></div>
 </div></section><section aria-labelledby="v71-missions-title" class="v71-missions" id="misiones">
 <div class="wrap">
@@ -2207,7 +2226,7 @@ footer .footer-bottom-links a:focus-visible{
 <h3>De la curiosidad a la creación.</h3>
 <p>Cada ruta de KUBIQ ACADEMY desarrolla distintas formas de pensamiento y creación digital.</p>
 <div class="status-line"></div>
-<div aria-label="Características de los programas KUBIQ" class="status-proof-grid"><div><strong>4–8</strong><span>estudiantes por grupo</span></div><div><strong>Por edad</strong><span>duración adaptada</span></div><div><strong>Proyectos</strong><span>para aplicar lo aprendido</span></div></div>
+<div aria-label="Características de los programas KUBIQ" class="status-proof-grid"><div><strong>Hasta 10</strong><span>estudiantes por grupo</span></div><div><strong>Por edad</strong><span>duración adaptada</span></div><div><strong>Proyectos</strong><span>para aplicar lo aprendido</span></div></div>
 </aside>
 </div>
 </section>
@@ -2223,7 +2242,7 @@ footer .footer-bottom-links a:focus-visible{
 </div>
 </div>
 </section>
-<section class="schedule-section" id="horarios"><div class="wrap"><div class="catalog-head"><span class="section-kicker">5 / CONVOCATORIAS Y HORARIOS</span><h2 class="section-title display">Aprende en un grupo que encaje con tu semana.</h2><p class="section-intro">Tenemos disponibilidad de clases durante la semana y los fines de semana. Consulta los grupos y horarios disponibles para el programa que te interesa.</p></div><div class="v81-schedule-layout"><div class="v81-schedule-card"><article><span>LUNES A VIERNES</span><strong>11:00 a. m. – 7:00 p. m.</strong></article><article><span>SÁBADOS Y DOMINGOS</span><strong>9:00 a. m. – 5:00 p. m.</strong></article><small>Hora de Ecuador (UTC−5). Los horarios específicos dependen de la disponibilidad de cada grupo.</small></div><div class="v81-schedule-side"><span class="section-kicker">GRUPOS REDUCIDOS</span><h3>De 4 a 8 estudiantes</h3><p>La modalidad regular contempla una clase en vivo por semana. Si deseas avanzar a un ritmo más intensivo, puedes consultar por dos clases semanales, sujetas a disponibilidad.</p><div class="one-to-one-callout"><div><strong>¿Buscas clases personalizadas 1:1?</strong><p>También puedes consultar por clases individuales con horarios a convenir, sujetas a disponibilidad.</p><a class="session-cta session-calendar-link" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' data-cal-link="kubiqacademy/sesion-informativa" data-cal-namespace="sesion-informativa" href="#">Consultar clases personalizadas</a></div></div></div></div></div></section>
+<section class="schedule-section" id="horarios" data-time-zone="{{zonaHoraria}}"><div class="wrap"><div class="catalog-head"><span class="section-kicker">5 / CONVOCATORIAS Y HORARIOS</span><h2 class="section-title display">Aprende en un grupo que encaje con tu semana.</h2><p class="section-intro">Estos son horarios tentativos. Consulta las opciones para tu programa antes de confirmar un grupo.</p></div><div class="v81-schedule-layout"><div class="v81-schedule-card"><article><span>LUNES A VIERNES</span><strong>{{entreSemana}}</strong></article><article><span>SÁBADOS Y DOMINGOS</span><strong>{{finDeSemana}}</strong></article><small>{{etiquetaZona}}. Los horarios específicos dependen de la disponibilidad de cada grupo.</small></div><div class="v81-schedule-side"><span class="section-kicker">GRUPOS REDUCIDOS</span><h3>Hasta 10 estudiantes</h3><p>La modalidad regular contempla una clase en vivo por semana. Si deseas avanzar a un ritmo más intensivo, puedes consultar por dos clases semanales, sujetas a disponibilidad.</p><div class="one-to-one-callout"><div><strong>¿Buscas clases personalizadas 1:1?</strong><p>También puedes consultar por clases individuales con horarios a convenir, sujetas a disponibilidad.</p><a class="session-cta session-calendar-link" data-booking="informativa" href="reservas.html?tipo=informativa">Consultar clases personalizadas</a></div></div></div></div></div></section>
 <section aria-labelledby="v78-reviews-title" class="v78-reviews" id="opiniones-familias">
 <div class="wrap">
 <div class="v78-reviews-head"><span class="section-kicker">EXPERIENCIA KUBIQ</span><h2 class="section-title display" id="v78-reviews-title">Así se vive una clase en KUBIQ.</h2><p class="section-intro">Así se construye una experiencia de aprendizaje que combina creatividad, acompañamiento y resultados que se pueden mostrar.</p></div>
@@ -2243,10 +2262,10 @@ footer .footer-bottom-links a:focus-visible{
 <article class="v91-review-card"><span class="v91-stars">✦</span><h3>Ideas que se convierten en proyectos</h3><p>Los estudiantes transforman su imaginación en historias, videojuegos, mundos y programas propios.</p></article>
 <article class="v91-review-card"><span class="v91-stars">✦</span><h3>Aprender haciendo</h3><p>Cada reto invita a probar, equivocarse, ajustar y descubrir nuevas formas de resolver problemas.</p></article>
 <article class="v91-review-card"><span class="v91-stars">✦</span><h3>Docentes que acompañan</h3><p>Las clases en vivo permiten preguntar, recibir orientación y avanzar con apoyo durante el proceso.</p></article>
-<article class="v91-review-card"><span class="v91-stars">✦</span><h3>Grupos pequeños</h3><p>De 4 a 8 estudiantes para favorecer la participación, la interacción y una guía más cercana.</p></article>
+<article class="v91-review-card"><span class="v91-stars">✦</span><h3>Grupos pequeños</h3><p>Hasta 10 estudiantes para favorecer la participación, la interacción y una guía más cercana.</p></article>
 <article class="v91-review-card"><span class="v91-stars">✦</span><h3>Creatividad con propósito</h3><p>La tecnología se convierte en una herramienta para expresar ideas y construir soluciones.</p></article>
 <article class="v91-review-card"><span class="v91-stars">✦</span><h3>Progreso que se puede mostrar</h3><p>Los proyectos y entregables ayudan a reconocer lo que cada estudiante logra crear y mejorar.</p></article>
-<article class="v91-review-card"><span class="v91-stars">✦</span><h3>Rutas para cada etapa</h3><p>Scratch, Roblox Studio y Python ofrecen desafíos distintos según el nivel y la experiencia.</p></article>
+<article class="v91-review-card"><span class="v91-stars">✦</span><h3>Rutas para cada etapa</h3><p>Scratch, Roblox Studio, Python e Inteligencia Artificial ofrecen desafíos distintos según el nivel y la experiencia.</p></article>
 <article class="v91-review-card"><span class="v91-stars">✦</span><h3>Habilidades para el futuro</h3><p>Programar fortalece el pensamiento lógico, la resolución de problemas y la confianza para crear.</p></article>
 </div>
 <div class="v91-review-controls"><button aria-label="Anterior" class="v91-review-arrow" data-review-prev="" type="button">←</button><div aria-label="Seleccionar beneficio" class="v91-review-dots"><button aria-label="Ir al beneficio 1" class="is-active" data-review-dot="0" type="button"></button><button aria-label="Ir al beneficio 2" data-review-dot="1" type="button"></button><button aria-label="Ir al beneficio 3" data-review-dot="2" type="button"></button><button aria-label="Ir al beneficio 4" data-review-dot="3" type="button"></button><button aria-label="Ir al beneficio 5" data-review-dot="4" type="button"></button><button aria-label="Ir al beneficio 6" data-review-dot="5" type="button"></button><button aria-label="Ir al beneficio 7" data-review-dot="6" type="button"></button><button aria-label="Ir al beneficio 8" data-review-dot="7" type="button"></button></div><button aria-label="Siguiente" class="v91-review-arrow" data-review-next="" type="button">→</button></div>
@@ -2258,20 +2277,20 @@ footer .footer-bottom-links a:focus-visible{
 <h2>Preguntas frecuentes</h2>
 <p>Resolvemos tus dudas sobre cursos, metodología, horarios e inscripción para que puedas elegir la ruta que mejor encaje con los intereses y la experiencia de tu hijo o hija.</p>
 <p><strong>¿Quieres conocer mejor nuestra metodología antes de decidir?</strong> Puedes agendar una sesión informativa para resolver tus dudas.</p>
-<div class="faq-contact"><a class="btn btn-primary session-calendar-link" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' data-cal-link="kubiqacademy/sesion-informativa" data-cal-namespace="sesion-informativa" href="#">Agendar sesión gratuita</a></div>
+<div class="faq-contact"><a class="btn btn-primary session-calendar-link" data-booking="informativa" href="reservas.html?tipo=informativa">Agendar sesión gratuita</a></div>
 <p><a class="secondary-text-link" href="experiencia.html">Conoce la KUBIQ Family Experience</a></p></div>
 <div aria-label="Preguntas frecuentes desplegables" class="faq-list reveal">
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Necesita experiencia o preparación previa?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">No. Los cursos iniciales están diseñados para comenzar desde cero; no se requieren conocimientos previos de programación. En los niveles avanzados, te orientaremos para comprobar que el curso encaje con la experiencia del estudiante.</p></div></details>
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Qué necesita para conectarse a las clases?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Una computadora y conexión a internet. Recomendamos contar con mouse y cámara para facilitar la participación y la interacción durante las sesiones. La cámara es ideal, pero no la presentamos como requisito obligatorio.</p></div></details>
-<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cómo son las clases?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Son clases online en vivo, en grupos pequeños de 4 a 8 estudiantes. Cada programa tiene una duración de sesión adaptada a la edad y al tipo de proyecto. Cada nivel tiene su propio número de clases y duración de sesión. Los detalles se muestran en la página de cada programa.</p></div></details>
+<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cómo son las clases?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Son clases online en vivo, en grupos pequeños de hasta 10 estudiantes. Cada programa tiene una duración de sesión adaptada a la edad y al tipo de proyecto. Cada nivel tiene su propio número de clases y duración de sesión. Los detalles se muestran en la página de cada programa.</p></div></details>
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Qué habilidades puede desarrollar?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Según el curso, podrá practicar pensamiento lógico, creatividad, resolución de problemas y diseño de proyectos digitales. Son habilidades que pueden apoyar su aprendizaje en otras áreas y su preparación para un mundo cada vez más tecnológico.</p></div></details>
 <details class="faq-more"><summary class="faq-more-summary">Ver más preguntas frecuentes <span aria-hidden="true">＋</span></summary>
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cómo puedo monitorear el aprendizaje de mi hijo?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Durante el curso, los estudiantes practican mediante actividades y proyectos adecuados a su nivel. En la sesión informativa te explicaremos cómo acompañamos su aprendizaje, cómo reciben orientación y qué pueden desarrollar en la ruta que te interesa.</p></div></details>
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cómo conoceré quién estará a cargo de las clases?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Antes de confirmar una matrícula, la familia recibirá información sobre la organización académica, la modalidad de acompañamiento y las personas responsables del servicio. Queremos que puedas revisar esa información y resolver tus preguntas antes de realizar cualquier pago.</p></div></details>
-<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿En qué consiste la experiencia introductoria?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Es una experiencia guiada de 30 minutos: conocemos los intereses del estudiante, realiza un pequeño desafío creativo, explicamos qué conceptos se trabajan y conversamos con la familia. El representante puede acompañar como observador y no existe compromiso de matrícula.</p></div></details>
+<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿En qué consiste la experiencia introductoria?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Es una clase introductoria gratuita de 30 minutos: conocemos los intereses del estudiante, realiza un pequeño desafío creativo y explicamos qué conceptos se trabajan. Después reservamos 15 minutos adicionales para conversar con su familia sobre el programa, precios y próximos pasos. La presencia del representante es indispensable y no existe compromiso de matrícula.</p></div></details>
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cuánto cuesta cada programa?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">El valor se comparte durante la orientación para que la familia conozca el precio total del programa, lo que incluye, las opciones de pago y las condiciones antes de decidir. No solicitamos pagos para enviar una consulta ni para recibir información.</p></div></details>
 <details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cuándo comienzan los grupos?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Las nuevas cohortes se organizan por programa, nivel y disponibilidad. Consulta las opciones antes de inscribirte.</p></div></details>
-<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cómo puedo comprobar que KUBIQ ACADEMY es confiable?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Es razonable querer conocer una academia antes de pagar. Te invitamos a agendar una sesión informativa: podremos explicarte la metodología, el contenido del curso, la organización académica, los horarios, los costos, las condiciones de inscripción y la información del servicio antes de que tomes una decisión. Te recomendamos revisar toda esa información por escrito y confirmar los datos de pago a través de nuestros canales oficiales. No tienes que inscribirte durante la sesión.</p><p itemprop="text"><a class="session-cta session-calendar-link" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' data-cal-link="kubiqacademy/sesion-informativa" data-cal-namespace="sesion-informativa" href="#">Agendar sesión gratuita</a></p></div></details>
+<details class="faq-item" itemprop="mainEntity" itemscope="" itemtype="https://schema.org/Question"><summary itemprop="name">¿Cómo puedo comprobar que KUBIQ ACADEMY es confiable?</summary><div class="faq-answer" itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer"><p itemprop="text">Es razonable querer conocer una academia antes de pagar. Te invitamos a agendar una sesión informativa: podremos explicarte la metodología, el contenido del curso, la organización académica, los horarios, los costos, las condiciones de inscripción y la información del servicio antes de que tomes una decisión. Te recomendamos revisar toda esa información por escrito y confirmar los datos de pago a través de nuestros canales oficiales. No tienes que inscribirte durante la sesión.</p><p itemprop="text"><a class="session-cta session-calendar-link" data-booking="informativa" href="reservas.html?tipo=informativa">Agendar sesión gratuita</a></p></div></details>
 </details>
 </div>
 </div>
@@ -2283,7 +2302,7 @@ footer .footer-bottom-links a:focus-visible{
 <h2 class="display">El próximo gran proyecto de tu hijo puede comenzar aquí.</h2>
 <p>En KUBIQ encontrará un espacio para explorar la tecnología, desarrollar habilidades digitales y transformar sus ideas en creaciones propias.</p>
 </div>
-<a class="btn btn-primary btn-experience btn-experience-final" href="https://cal.com/kubiqacademy/30min" rel="noopener" target="_blank"><span>Agendar sesión gratuita</span><span aria-hidden="true" class="experience-arrow">↗</span></a>
+<a class="btn btn-primary btn-experience btn-experience-final" href="reservas.html?tipo=experiencia" data-booking="experiencia" rel="noopener" target="_blank"><span>Reservar clase gratuita</span><span aria-hidden="true" class="experience-arrow">↗</span></a>
 </div>
 </div>
 </section>
@@ -2295,7 +2314,7 @@ footer .footer-bottom-links a:focus-visible{
 <h2>Conoce <span class="yellow-accent">KUBIQ</span> ACADEMY.</h2>
 <p>Reserva una conversación breve para conocer nuestra metodología, explorar los cursos y resolver tus preguntas antes de inscribirte.</p>
 <ul class="booking-points"><li>Conoce nuestros programas y niveles</li><li>Recibe orientación según la edad e intereses</li><li>Consulta horarios y próximos grupos</li></ul>
-<button class="btn btn-primary" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' data-cal-link="kubiqacademy/sesion-informativa" data-cal-namespace="sesion-informativa" type="button">Agendar sesión gratuita</button>
+<a class="btn btn-primary" data-booking="informativa" href="reservas.html?tipo=informativa">Agendar sesión gratuita</a>
 <span class="booking-note">Reunión online · Reserva gratuita</span>
 </aside>
 <div class="contact-panel reveal">
@@ -2303,18 +2322,17 @@ footer .footer-bottom-links a:focus-visible{
 <h2 id="contact-heading">¿Tienes preguntas? Estamos para ayudarte.</h2>
 <p>Cuéntanos la edad, los intereses y la experiencia de tu hijo o hija. Te orientaremos sobre el curso y el nivel que podrían encajar mejor.</p>
 <div class="contact-channels">
-<a class="contact-channel whatsapp-channel" href="https://wa.me/593984538209?text=Hola%20KUBIQ%20ACADEMY%2C%20quisiera%20hacer%20una%20consulta." rel="noopener" target="_blank"><span aria-hidden="true" class="contact-icon whatsapp-brand"><svg aria-label="WhatsApp" role="img" viewbox="0 0 32 32"><circle cx="16" cy="16" fill="#25D366" r="15"></circle><path d="M23.1 8.8A9.8 9.8 0 0 0 7.7 20.6L6.4 25.4l4.9-1.3a9.8 9.8 0 0 0 11.8-15.3ZM16 23.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.9.8.8-2.8-.2-.3a7.4 7.4 0 1 1 6.4 3.5Zm4.1-5.5c-.2-.1-1.3-.7-1.5-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.1.2-.3.2-.4s0-.3 0-.4-.5-1.2-.7-1.6c-.2-.4-.4-.3-.5-.3h-.4c-.1 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.3a8.6 8.6 0 0 0 3.3 2.9c.5.2.9.4 1.2.5.5.2 1 .2 1.4.1.4-.1 1.3-.5 1.5-1s.2-.9.2-1-.2-.2-.4-.3Z" fill="#fff"></path></svg></span><span><strong>WhatsApp</strong><span>Si prefieres escribirnos, puedes dejarnos tu consulta por este medio.</span></span></a>
+<a class="contact-channel whatsapp-channel" href="https://wa.me/593964210182?text=Hola%20KUBIQ%20ACADEMY%2C%20quisiera%20hacer%20una%20consulta." rel="noopener" target="_blank"><span aria-hidden="true" class="contact-icon whatsapp-brand"><svg aria-label="WhatsApp" role="img" viewbox="0 0 32 32"><circle cx="16" cy="16" fill="#25D366" r="15"></circle><path d="M23.1 8.8A9.8 9.8 0 0 0 7.7 20.6L6.4 25.4l4.9-1.3a9.8 9.8 0 0 0 11.8-15.3ZM16 23.4a7.4 7.4 0 0 1-3.8-1l-.3-.2-2.9.8.8-2.8-.2-.3a7.4 7.4 0 1 1 6.4 3.5Zm4.1-5.5c-.2-.1-1.3-.7-1.5-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.2-1.5c-.1-.2 0-.3.1-.4l.4-.5c.1-.1.2-.3.2-.4s0-.3 0-.4-.5-1.2-.7-1.6c-.2-.4-.4-.3-.5-.3h-.4c-.1 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.3a8.6 8.6 0 0 0 3.3 2.9c.5.2.9.4 1.2.5.5.2 1 .2 1.4.1.4-.1 1.3-.5 1.5-1s.2-.9.2-1-.2-.2-.4-.3Z" fill="#fff"></path></svg></span><span><strong>WhatsApp</strong><span>Si prefieres escribirnos, puedes dejarnos tu consulta por este medio.</span></span></a>
 </div>
 </div>
 </div>
 </section>
 </main>
 <div aria-hidden="true" class="course-modal-backdrop" id="courseModalBackdrop"><section aria-describedby="courseModalDescription" aria-labelledby="courseModalTitle" aria-modal="true" class="course-modal" role="dialog"><button aria-label="Cerrar detalles del curso" class="course-modal-close" type="button">×</button><div class="course-modal-top"><div class="course-modal-art"><img alt="" decoding="async" id="courseModalImage" loading="lazy" src=""/></div><div><span class="course-modal-level" id="courseModalLevel"></span><h2 id="courseModalTitle"></h2><p class="course-modal-age" id="courseModalAge"></p></div></div><div class="course-modal-body"><p id="courseModalDescription"></p><h3>¿Qué explorará?</h3><ul id="courseModalTopics"></ul><h3>Habilidades que desarrollará</h3><ul id="courseModalSkills"></ul><div class="course-modal-actions"><a class="btn btn-ghost course-program-link" href="programas/scratch/" id="courseProgramLink">Ver programa completo</a><button class="btn btn-primary" id="courseEnrollBtn" type="button">Solicitar matrícula ↗</button><a class="btn btn-ghost" href="experiencia.html">Conocer la experiencia KUBIQ</a></div><p class="course-modal-footnote">La solicitud no genera un cobro. Te compartiremos el precio total, horarios, disponibilidad y condiciones antes de confirmar la matrícula.</p></div></section></div>
-<div aria-hidden="true" class="enroll-backdrop" id="enrollBackdrop"><section aria-labelledby="enrollTitle" aria-modal="true" class="enroll-dialog" role="dialog"><button aria-label="Cerrar formulario de inscripción" class="enroll-close" type="button">×</button><header class="enroll-head"><h2 id="enrollTitle">Solicita tu inscripción</h2><p>Cuéntanos un poco sobre el estudiante. Esta es una solicitud de orientación, no una matrícula ni un pago. Te contactaremos para recomendar el nivel, compartir el valor total del programa y explicar horarios, condiciones y medios de pago por escrito.</p></header><form class="enroll-form" id="enrollForm">
+<div aria-hidden="true" class="enroll-backdrop" id="enrollBackdrop"><section aria-labelledby="enrollTitle" aria-modal="true" class="enroll-dialog" role="dialog"><button aria-label="Cerrar formulario de inscripción" class="enroll-close" type="button">×</button><header class="enroll-head"><h2 id="enrollTitle">Solicita tu inscripción</h2><p>Cuéntanos un poco sobre el estudiante. Esta es una solicitud de orientación, no una matrícula ni un pago. Te contactaremos para recomendar el nivel, compartir el valor total del programa y explicar horarios, condiciones y medios de pago por escrito.</p></header><form class="enroll-form" id="enrollForm" action="#contacto" method="post" enctype="text/plain" data-email-subject="Solicitud de inscripción · KUBIQ Academy"><input type="text" name="_website" autocomplete="off" tabindex="-1" hidden/>
 <div class="enroll-field"><label for="repName">Nombre del padre, madre o representante *</label><input autocomplete="name" id="repName" name="representante" required=""/></div>
 <div class="enroll-field"><label for="repEmail">Correo electrónico *</label><input autocomplete="email" id="repEmail" name="email" placeholder="tu@email.com" required="" type="email"/></div>
-<div class="enroll-field"><label for="repWhatsApp">WhatsApp con código de país *</label><input autocomplete="tel" id="repWhatsApp" name="whatsapp" placeholder="+593 ..." required="" type="tel"/></div>
-<div class="enroll-field"><label for="studentName">Nombre del estudiante *</label><input autocomplete="off" id="studentName" name="estudiante" required=""/></div>
+<div class="enroll-field"><label for="repPhone">Teléfono con código de país (opcional)</label><input autocomplete="tel" id="repPhone" name="teléfono" placeholder="+593 ..." type="tel"/></div>
 <div class="enroll-field"><label for="studentAge">Edad del estudiante *</label><select id="studentAge" name="edad" required=""><option value="">Selecciona una edad</option><option value="8">8 años</option><option value="9">9 años</option><option value="10">10 años</option><option value="11">11 años</option><option value="12">12 años</option><option value="13">13 años</option><option value="14">14 años</option><option value="15">15 años</option><option value="16">16 años</option><option value="17">17 años</option></select></div>
 <div class="enroll-field"><label for="enrollCourse">Curso de interés *</label><select id="enrollCourse" name="curso" required=""><option value="">Selecciona un curso</option>{{opcionesCursos}}</select></div>
 <div class="enroll-field"><label for="enrollFrequency">Frecuencia preferida *</label><select id="enrollFrequency" name="frecuencia" required=""><option value="">Selecciona una opción</option><option>Una clase por semana (modalidad regular)</option><option>Dos clases por semana (modalidad intensiva)</option><option>Quisiera asesoría</option></select><small class="frequency-note">La modalidad intensiva está sujeta a disponibilidad de horarios y grupos.</small></div>
@@ -2329,14 +2347,14 @@ footer .footer-bottom-links a:focus-visible{
 <label class="preference-option"><input name="dias" type="checkbox" value="Domingo"/><span>Domingo</span></label>
 </div></fieldset>
 <fieldset class="enroll-field full preference-fieldset"><legend>Horarios preferidos</legend><div class="preference-options time-options">
-<label class="preference-option"><input name="franja" type="checkbox" value="Lunes a viernes: 11:00 a. m. – 7:00 p. m."/><span>Lunes a viernes · 11:00 a. m. – 7:00 p. m.</span></label>
-<label class="preference-option"><input name="franja" type="checkbox" value="Sábados y domingos: 9:00 a. m. – 5:00 p. m."/><span>Sábados y domingos · 9:00 a. m. – 5:00 p. m.</span></label>
+<label class="preference-option"><input name="franja" type="checkbox" value="Lunes a viernes: {{entreSemana}}"/><span>Lunes a viernes · {{entreSemana}}</span></label>
+<label class="preference-option"><input name="franja" type="checkbox" value="Sábados y domingos: {{finDeSemana}}"/><span>Sábados y domingos · {{finDeSemana}}</span></label>
 <label class="preference-option"><input name="franja" type="checkbox" value="Cualquier horario disponible"/><span>Cualquier horario disponible</span></label>
 </div><small>Los horarios se confirman según la disponibilidad de cada grupo (hora de Ecuador, UTC−5).</small></fieldset>
 <div class="enroll-field full"><label for="enrollSchedule">Otro detalle de disponibilidad (opcional)</label><input id="enrollSchedule" name="horario" placeholder="Ej.: después de las 4:00 p. m."/></div>
 <p class="enroll-note">Enviar esta solicitud no confirma la matrícula ni genera un cobro. Primero recibirás información sobre el precio total, disponibilidad, condiciones y opciones de pago. No incluyas información bancaria en este formulario.</p>
 <div class="enroll-field full v71-consent"><div class="consent-row"><input id="enrollConsent" name="consentimiento" required="" type="checkbox"/><label for="enrollConsent">Confirmo que soy padre, madre o representante legal del estudiante. He leído el <a href="privacidad.html" target="_blank" rel="noopener">Aviso de privacidad</a> y autorizo a KUBIQ Academy a utilizar estos datos para gestionar mi solicitud y contactarme.</label></div><small>Los datos se utilizarán para gestionar tu solicitud y comunicarnos contigo. Consulta el Aviso de privacidad para conocer tus derechos y cómo ejercerlos.</small></div>
-<div class="enroll-submit-wrap"><button class="btn btn-primary" type="submit">Enviar</button><p aria-live="polite" class="enroll-status" id="enrollStatus"></p></div>
+<div class="enroll-submit-wrap"><button class="btn btn-primary" type="submit">Enviar solicitud</button><p aria-live="polite" class="enroll-status" data-email-status id="enrollStatus"></p></div>
 </form></section></div>
 <footer>
 <div class="wrap footer-main">
@@ -2346,18 +2364,20 @@ footer .footer-bottom-links a:focus-visible{
 </div>
 <div class="footer-col"><h3>Explora</h3><div class="footer-links"><a href="index.html#propuesta">Nuestra esencia</a><a href="index.html#cursos">Cursos</a><a href="index.html#faq">Preguntas frecuentes</a><a href="index.html#contacto">Contacto</a><a href="experiencia.html">KUBIQ Family Experience</a><a href="kubiq-progress.html">KUBIQ PROGRESS</a></div></div>
 <div class="footer-col"><h3>¿Representas una escuela?</h3><div class="footer-school-card"><strong>La programación también puede llegar a tu institución.</strong><p>Conoce opciones de convenio, clases en vivo, beneficios para estudiantes y formación docente.</p><a href="escuelas.html">Conocer propuesta para escuelas</a></div></div>
-<div class="footer-col"><h3>Conecta con KUBIQ</h3><p>¿Quieres orientación sobre un curso o explorar una colaboración?</p><div class="footer-links"><a class="session-calendar-link" data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}' data-cal-link="kubiqacademy/sesion-informativa" data-cal-namespace="sesion-informativa" href="#">Agenda una sesión informativa</a></div><div aria-label="Redes sociales y correo de KUBIQ ACADEMY" class="social-links">
+<div class="footer-col"><h3>Conecta con KUBIQ</h3><p>¿Quieres orientación sobre un curso o explorar una colaboración?</p><div class="footer-links"><a class="session-calendar-link" data-booking="informativa" href="reservas.html?tipo=informativa">Agenda una sesión informativa</a></div><div aria-label="Redes sociales y correo de KUBIQ ACADEMY" class="social-links">
 <a aria-label="Instagram de KUBIQ Academy" class="social-placeholder" title="Instagram" href="https://www.instagram.com/kubiq_academy/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2.2A2.8 2.8 0 0 0 4.2 7v10A2.8 2.8 0 0 0 7 19.8h10a2.8 2.8 0 0 0 2.8-2.8V7A2.8 2.8 0 0 0 17 4.2H7zm5 2.3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2.2a3.3 3.3 0 1 0 0 6.6 3.3 3.3 0 0 0 0-6.6zm5.8-3a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"></path></svg></a>
 <a aria-label="Facebook de KUBIQ Academy" class="social-placeholder" title="Facebook" href="https://www.facebook.com/share/1RF2zPuwxy/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.6v1.7H7V13h2.8v8h3.7z"></path></svg></a>
 <span aria-label="LinkedIn, próximamente" class="social-placeholder linkedin" title="LinkedIn · Próximamente">in</span>
-<span aria-label="Correo electrónico, próximamente" class="social-placeholder" title="Correo electrónico · Próximamente"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm9 7.1L20.3 7H3.7l8.3 5.1zm0 2.5L3 8.9V17h18V8.9l-9 5.7z"></path></svg></span>
+<a aria-label="Escribir a KUBIQ Academy por correo electrónico" class="social-placeholder" title="kubiqacademy@gmail.com" href="mailto:kubiqacademy@gmail.com"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zm9 7.1L20.3 7H3.7l8.3 5.1zm0 2.5L3 8.9V17h18V8.9l-9 5.7z"></path></svg></a>
 </div></div>
 </div>
 <div class="wrap footer-bottom"><p class="footer-copyright">© <span id="year"></span> KUBIQ ACADEMY. Todos los derechos reservados.</p><div class="footer-bottom-links"><a href="index.html#contacto">Hablemos</a><a href="privacidad.html" class="footer-privacy-link">Aviso de privacidad</a></div></div></footer>
-<!-- Cal.com element-click embed: KUBIQ ACADEMY trial booking -->
+<!-- Agenda propia de KUBIQ -->
 <script defer="" src="scripts/main.js"></script>
-<script defer="" src="scripts/cal-embed.js"></script>
-<script defer="True" src="scripts/kubiq-interactions.js"></script>
+<script defer="" src="scripts/form-email.js"></script>
+<script defer src="scripts/agenda-kubiq.js?v=3"></script>
+
+<script defer src="scripts/creator-quiz-logic.js?v=3"></script><script defer="True" src="scripts/kubiq-interactions.js?v=3"></script>
 <style id="kubiq-v106-faq-more">
 .faq-more{margin-top:14px;border:1px solid rgba(116,76,255,.22);border-radius:18px;background:rgba(255,255,255,.72);overflow:hidden}
 .faq-more-summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:12px;padding:17px 20px;color:#5733d3;font-weight:800;cursor:pointer;transition:background .2s ease,color .2s ease}
@@ -2755,7 +2775,7 @@ footer .footer-bottom-links a:focus-visible{
 @media(max-width:760px){
  .experience-arrow,.hero .btn span[aria-hidden="true"]{font-size:16px!important;width:22px;height:22px;flex-basis:22px}
  .v156-extra-learning{display:list-item!important}
- .faq-contact,.session-calendar-link,[data-cal-link="kubiqacademy/sesion-informativa"]{margin-left:auto!important;margin-right:auto!important;text-align:center!important;justify-content:center!important}
+ .faq-contact,.session-calendar-link,[data-booking="informativa"]{margin-left:auto!important;margin-right:auto!important;text-align:center!important;justify-content:center!important}
 }
 </style>
 <style id="kubiq-v172-responsive-hero-safe-area">

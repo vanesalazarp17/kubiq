@@ -1,0 +1,4 @@
+header .student-access{display:flex;justify-content:flex-end;align-items:center;padding:4px max(20px,calc((100% - 1180px)/2)) 9px;background:#fff;border-top:1px solid #edf0f8}
+header .student-access a{font:700 13px/1.5 Nunito,system-ui,sans-serif;color:#45547c;text-decoration:none;white-space:nowrap}
+header .student-access strong{color:#5736c5}header .student-access a:hover{text-decoration:underline}header .student-access a:focus-visible{outline:3px solid #00bbdf;outline-offset:4px}
+@media(max-width:760px){header .student-access{justify-content:center;padding:6px 12px}header .student-access a{font-size:12px}}

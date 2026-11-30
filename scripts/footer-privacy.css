@@ -1,0 +1,7 @@
+/* Align the privacy link consistently at the right hand edge of each public page. */
+footer .footer-privacy-link,footer .experience-footer-inner a,footer .kubiq-footer-inner>a{margin-left:auto!important;margin-right:0!important;justify-self:end!important;text-align:right!important}
+footer .footer-bottom-links{justify-content:flex-end!important}
+footer .experience-footer-inner{display:flex!important;align-items:center;justify-content:flex-end!important;width:100%!important;margin:0!important}
+footer .kubiq-footer-inner{justify-content:space-between!important}
+footer .foot .footer-privacy-link{margin-left:auto!important}
+@media(max-width:760px){footer .footer-bottom-links{width:100%;justify-content:flex-end!important}footer .kubiq-footer-inner>a,footer .foot .footer-privacy-link{margin-left:auto!important;display:block!important}footer .course-footer-inner .footer-privacy-link{justify-self:end!important}}

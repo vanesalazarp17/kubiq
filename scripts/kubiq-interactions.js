@@ -1,18 +1,68 @@
 (()=>{'use strict';
 const quiz=document.querySelector('#kubiq-creator-quiz');
-if(quiz){
- const steps=[
-  {q:'¿Qué te gustaría crear?',opts:[['Un videojuego con personajes e historias','scratch'],['Un mundo 3D que otros puedan explorar','roblox'],['Un programa que resuelva un reto','python'],['Un proyecto que aprenda a reconocer objetos','ia']]},
-  {q:'¿Qué actividad te entusiasma más?',opts:[['Diseñar personajes, animaciones y reglas','scratch'],['Construir escenarios y experiencias 3D','roblox'],['Descubrir cómo funciona el código','python'],['Entrenar una IA con imágenes, sonidos o datos','ia']]},
-  {q:'¿Qué reto elegirías?',opts:[['Crear un juego con niveles y desafíos','scratch'],['Diseñar un mundo interactivo','roblox'],['Programar una herramienta o solución','python'],['Diseñar un sistema que recomiende libros o juegos','ia']]}
+if (quiz) {
+ const levels=JSON.parse(document.querySelector('#kubiq-recommendation-data').textContent);
+ const q=quiz.querySelector('[data-quiz-question]'),options=quiz.querySelector('[data-quiz-options]'),label=quiz.querySelector('[data-quiz-step-label]'),bar=quiz.querySelector('[data-quiz-progress]'),result=quiz.querySelector('[data-quiz-result]'),title=quiz.querySelector('[data-quiz-result-title]'),copy=quiz.querySelector('[data-quiz-result-copy]'),link=quiz.querySelector('[data-quiz-result-link]'),image=quiz.querySelector('[data-quiz-logo]'),reset=quiz.querySelector('[data-quiz-reset]');
+ const chooser=quiz.querySelector('[data-quiz-chooser]'),back=quiz.querySelector('[data-quiz-back]'),continueOther=quiz.querySelector('[data-quiz-other]');
+ const families={scratch:'Scratch',roblox:'Roblox Studio',python:'Python',ia:'Inteligencia Artificial'};
+ const answer=(text,weights={},extra={})=>({text,weights,...extra});
+ const childQuestions=[
+  {key:'project',question:'Si tuvieras una tarde para crear algo increíble, ¿qué elegirías?',choices:[answer('🎮 Inventar un videojuego con mis personajes y reglas',{scratch:3}),answer('🌍 Construir un mundo 3D para explorar con mis amigos',{roblox:3}),answer('💻 Crear un programa o juego que haga exactamente lo que imagino',{python:3}),answer('🤖 Enseñar a una máquina a reconocer imágenes o resolver un reto',{ia:3}),answer('✨ Todavía quiero descubrir qué me gusta')]},
+  {key:'challenge',question:'¿Qué tipo de desafío te divierte más?',choices:[answer('Crear una historia y hacer que todo suceda en orden',{scratch:2}),answer('Diseñar espacios, niveles y objetos',{roblox:2}),answer('Encontrar errores, probar ideas y hacer que el código funcione',{python:2}),answer('Buscar patrones, probar predicciones y experimentar con datos',{ia:2})]},
+  {key:'creation',question:'Cuando tienes una idea nueva, ¿cómo te gusta empezar?',choices:[answer('Moviendo piezas, colores e imágenes hasta ver mi idea',{scratch:2}),answer('Construyendo y explorando un escenario',{roblox:2}),answer('Escribiendo instrucciones y resolviendo un problema paso a paso',{python:2}),answer('Haciendo preguntas, probando ejemplos y viendo qué aprende una máquina',{ia:2})]},
+  {key:'confidence',question:'¿Qué has probado antes por tu cuenta?',choices:[answer('Nunca he programado; tengo ganas de empezar'),answer('He creado animaciones o juegos con bloques',{scratch:1}),answer('He construido mapas o experiencias en Roblox Studio',{roblox:1}),answer('He escrito pequeñas líneas de código',{python:1}),answer('He probado herramientas de IA y quiero entenderlas',{ia:1})]},
  ];
- const data={scratch:{name:'Scratch',copy:'Una ruta visual para crear historias, animaciones y videojuegos. Puedes comenzar con Scratch Inicial o avanzar a Scratch Avanzado.',img:'imagenes/course-scratch-inicial.gif',href:'programas/scratch/index.html'},roblox:{name:'Roblox Studio',copy:'Una ruta para construir escenarios, mundos 3D y experiencias interactivas con Roblox Studio.',img:'imagenes/course-roblox-inicial.gif',href:'programas/roblox/index.html'},python:{name:'Python',copy:'Una ruta para aprender programación textual, resolver retos y desarrollar proyectos con código.',img:'imagenes/course-python-inicial.gif',href:'programas/python/index.html'},ia:{name:'Inteligencia Artificial',copy:'Descubre cómo aprende la IA y entrena tus primeros modelos en IA Exploradores. Después puedes diseñar y probar soluciones en IA Creadores.',img:'imagenes/course-ia-exploradores.webp',href:'programas/ia/index.html'}};
- const initialScore=()=>Object.fromEntries(Object.keys(data).map(route=>[route,0]));
- let step=0,score=initialScore();
- const q=quiz.querySelector('[data-quiz-question]'),opts=quiz.querySelector('[data-quiz-options]'),label=quiz.querySelector('[data-quiz-step-label]'),bar=quiz.querySelector('[data-quiz-progress]'),result=quiz.querySelector('[data-quiz-result]'),reset=quiz.querySelector('[data-quiz-reset]');
- function render(){const s=steps[step];q.textContent=s.q;label.textContent=`Pregunta ${step+1} de ${steps.length}`;bar.style.width=`${((step+1)/steps.length)*100}%`;opts.hidden=false;result.hidden=true;reset.hidden=true;opts.replaceChildren();s.opts.forEach(([txt,route])=>{const b=document.createElement('button');b.type='button';b.className='creator-quiz-option';b.textContent=txt;b.addEventListener('click',()=>{score[route]++;if(step<steps.length-1){step++;render()}else showResult()});opts.append(b)})}
- function showResult(){opts.hidden=true;label.textContent='Tu recomendación está lista';bar.style.width='100%';const winner=Object.keys(score).sort((a,b)=>score[b]-score[a])[0],d=data[winner];quiz.querySelector('[data-quiz-result-title]').textContent=d.name;quiz.querySelector('[data-quiz-result-copy]').textContent=d.copy;const img=quiz.querySelector('[data-quiz-logo]');img.src=d.img;img.alt=`Logo de ${d.name} de KUBIQ Academy`;quiz.querySelector('[data-quiz-result-link]').href=d.href;result.hidden=false;reset.hidden=false}
- reset.addEventListener('click',()=>{step=0;score=initialScore();render()});render();
+ const parentQuestions=[
+  {key:'goal',question:'¿Qué te gustaría que tu hijo desarrolle a través de sus clases?',choices:[answer('Creatividad, imaginación y expresión a través de historias y juegos',{scratch:3}),answer('Diseño, visión espacial y construcción de proyectos propios',{roblox:3}),answer('Pensamiento lógico, autonomía y resolución de problemas',{python:3}),answer('Curiosidad científica, pensamiento crítico y uso responsable de IA',{ia:3}),answer('Todavía queremos descubrir sus fortalezas')]},
+  {key:'observed',question:'Cuando usa tecnología, ¿qué actividad le mantiene más concentrado?',choices:[answer('Crear dibujos, historias, animaciones o juegos sencillos',{scratch:2}),answer('Construir escenarios, diseñar niveles o explorar mundos virtuales',{roblox:2}),answer('Resolver acertijos, experimentar con instrucciones o programar',{python:2}),answer('Preguntar cómo funciona una tecnología y probar herramientas inteligentes',{ia:2}),answer('No he podido identificarlo todavía')]},
+  {key:'support',question:'¿Cómo suele afrontar un reto que todavía no domina?',choices:[answer('Prefiere ejemplos visuales, instrucciones cortas y acompañamiento',{}, {note:'Le favorecerá un acompañamiento gradual y ejemplos visuales.'}),answer('Prueba diferentes ideas y aprende al experimentar',{}, {note:'Los retos abiertos pueden ayudarle a aprender por experimentación.'}),answer('Investiga, detecta errores y busca una solución por su cuenta',{}, {note:'Puede disfrutar proyectos que fomenten su autonomía y resolución de problemas.'}),answer('Depende del reto; aún necesita encontrar su confianza',{}, {note:'Conviene ofrecerle desafíos progresivos que fortalezcan su confianza.'})]},
+  {key:'confirmed',question:'¿KUBIQ ya confirmó un nivel avanzado o el estudiante aprobó un nivel previo?',choices:[answer('No, necesitamos orientación para elegir el nivel',{}, {value:'none'}),...Object.entries(families).map(([program,name])=>answer('KUBIQ confirmó el nivel avanzado de '+name,{}, {program})),answer('Ya aprobó IA Exploradores',{}, {value:'ia-passed'})]},
+ ];
+ let age=null,mode=null,step=0,answers={child:{},parent:{}},completed={child:false,parent:false};
+ const questions=()=>mode==='child'?childQuestions:parentQuestions;
+ function option(text,select){const b=document.createElement('button');b.type='button';b.className='creator-quiz-option';b.textContent=text;b.addEventListener('click',select);options.append(b);}
+ function chooseMode(selected){
+  mode=selected;step=0;answers[mode]={};completed[mode]=false;chooser.hidden=true;result.hidden=true;continueOther.hidden=true;render(true);
+ }
+ function showChooser(focus=false){
+  mode=null;step=0;chooser.hidden=false;options.hidden=true;result.hidden=true;reset.hidden=false;back.hidden=true;continueOther.hidden=true;q.hidden=true;label.textContent='Elige cómo quieres comenzar';bar.style.width='0%';
+  if(focus)chooser.querySelector('button').focus();
+ }
+ function showResult(){
+  const suggestion=globalThis.KubiqQuizLogic.recommend(levels,completed.child?answers.child:{},completed.parent?answers.parent:{},age);
+  const recommended=suggestion.level;options.hidden=true;result.hidden=false;reset.hidden=false;back.hidden=false;bar.style.width='100%';
+  q.hidden=true;label.textContent=completed.child&&completed.parent?'Resultado de ambas perspectivas':'Resultado de la orientación';
+  image.hidden=!recommended;title.textContent=recommended?.title||'Exploremos juntos tu ruta';
+  if(recommended){
+   image.src=recommended.image;image.alt='Insignia de '+recommended.title;
+   const reason=suggestion.confirmed?'KUBIQ ya confirmó este nivel avanzado; esa validación tiene prioridad.':completed.child&&completed.parent?'Combinamos lo que disfruta el estudiante con las observaciones y objetivos de su representante.':completed.child?'Esta ruta coincide con los proyectos y desafíos que más te atraen.':'Esta ruta responde a los intereses observados y los objetivos de aprendizaje.';
+   copy.textContent=[reason,suggestion.ageMismatch?'La edad orientativa de este nivel es '+recommended.min+'–'+recommended.max+' años; confirma los detalles con KUBIQ, sin cambiar el nivel ya validado.':'',recommended.description,suggestion.confirmedOther?'Además, KUBIQ ya confirmó '+suggestion.confirmedOther.title+'. Ese nivel se conserva como opción validada, aunque tus intereses apuntan a otra ruta.':'',completed.parent?answers.parent.support?.note:'','Requisitos: '+recommended.requirements,suggestion.alternatives.length?'También puedes explorar '+suggestion.alternatives.map(x=>x.title).join(' o ')+'.':''].filter(Boolean).join(' ');
+   link.href=recommended.href;link.textContent='Ver programa';
+  }else{
+   copy.textContent='No elegiremos un curso al azar. Podemos ayudarte a descubrir la ruta adecuada'+(suggestion.alternatives.length?': '+suggestion.alternatives.map(x=>x.title).join(' o '):' según la edad y experiencia')+'.';
+   link.href='#contacto';link.textContent='Pedir orientación';
+  }
+  continueOther.hidden=completed.child&&completed.parent;
+  continueOther.textContent=completed.child?'Completar cuestionario del representante →':'Completar cuestionario del estudiante →';
+  title.focus();
+ }
+ function render(focus=false){
+  q.hidden=false;options.replaceChildren();options.hidden=false;result.hidden=true;reset.hidden=false;back.hidden=false;continueOther.hidden=true;
+  const list=questions(),needsAge=age===null;
+  if(needsAge){
+   q.textContent=mode==='child'?'¿Cuántos años tienes?':'¿Qué edad tiene el estudiante?';label.textContent=(mode==='child'?'ESTUDIANTE':'REPRESENTANTE')+' · Edad';bar.style.width='10%';
+   for(let n=8;n<=17;n++)option(n+' años',()=>{age=n;step=0;render(true);});
+  }else{
+   const item=list[step];q.textContent=item.question;label.textContent=(mode==='child'?'ESTUDIANTE':'REPRESENTANTE')+' · Pregunta '+(step+1)+' de '+list.length;bar.style.width=((step+1)/list.length*100)+'%';
+   item.choices.forEach(a=>option(a.text,()=>{answers[mode][item.key]=a;step++;if(step===list.length){completed[mode]=true;showResult();}else render(true);}));
+  }
+  if(focus)q.focus();
+ }
+ chooser.querySelectorAll('[data-quiz-mode]').forEach(b=>b.addEventListener('click',()=>chooseMode(b.dataset.quizMode)));
+ continueOther.addEventListener('click',()=>chooseMode(completed.child?'parent':'child'));
+ back.addEventListener('click',()=>{if(!mode||step===0||result.hidden===false)showChooser(true);else{step--;render(true);}});
+ reset.addEventListener('click',()=>{age=null;answers={child:{},parent:{}};completed={child:false,parent:false};showChooser(true);});
+ showChooser();
 }
 
 const reviewTrack=document.querySelector('.v91-review-track');

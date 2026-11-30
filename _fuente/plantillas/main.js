@@ -71,16 +71,11 @@ document.querySelectorAll('.course-open').forEach(card=>{
   card.addEventListener('keydown',event=>{if(event.target===card&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openCourse(card)}});
 });closeBtn.addEventListener('click',closeCourse);backdrop.addEventListener('click',e=>{if(e.target===backdrop)closeCourse()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&backdrop.classList.contains('open')&&!enrollBackdrop?.classList.contains('open'))closeCourse()});
 
-const enrollBackdrop=document.getElementById('enrollBackdrop'), enrollClose=enrollBackdrop.querySelector('.enroll-close'), enrollForm=document.getElementById('enrollForm');
+const enrollBackdrop=document.getElementById('enrollBackdrop'), enrollClose=enrollBackdrop.querySelector('.enroll-close');
 function openEnrollment(courseName=''){enrollmentReturnFocus=document.activeElement;document.getElementById('enrollCourse').value=courseName;document.getElementById('enrollStatus').textContent='';enrollBackdrop.classList.add('open');enrollBackdrop.setAttribute('aria-hidden','false');syncModalScroll();enrollClose.focus()}
 function closeEnrollment(){enrollBackdrop.classList.remove('open');enrollBackdrop.setAttribute('aria-hidden','true');syncModalScroll();if(backdrop.classList.contains('open'))document.getElementById('courseEnrollBtn')?.focus();else if(enrollmentReturnFocus?.isConnected)enrollmentReturnFocus.focus()}
 enrollClose.addEventListener('click',closeEnrollment);enrollBackdrop.addEventListener('click',e=>{if(e.target===enrollBackdrop)closeEnrollment()});
 
-enrollForm.addEventListener('submit',event=>{event.preventDefault();if(!enrollForm.reportValidity())return;const consent=document.getElementById('enrollConsent');if(!consent?.checked){consent?.focus();return;}const data=new FormData(enrollForm);const details=[
-'Solicitud de inscripción — KUBIQ ACADEMY','',
-'Representante: '+data.get('representante'),'Correo: '+data.get('email'),'WhatsApp: '+data.get('whatsapp'),'Estudiante: '+data.get('estudiante'),'Edad: '+data.get('edad'),'Curso: '+data.get('curso'),'Frecuencia: '+data.get('frecuencia'),'País: '+data.get('pais'),'Días preferidos: '+(data.getAll('dias').join(', ')||'Sin preferencia indicada'),'Franjas horarias: '+(data.getAll('franja').join(', ')||'Sin preferencia indicada'),'Detalle de disponibilidad: '+(data.get('horario')||'Sin detalle adicional'),
-'Por favor, compartir el precio total del programa, disponibilidad, condiciones y opciones de pago por escrito. Esta solicitud no confirma matrícula ni pago.'
-].join('\n');document.getElementById('enrollStatus').textContent='Se abrirá WhatsApp con tu solicitud. Envíala para recibir orientación y el detalle de precios y condiciones. No se realiza ningún cobro en este paso.';window.open('https://wa.me/593984538209?text='+encodeURIComponent(details),'_blank','noopener');});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&enrollBackdrop.classList.contains('open'))closeEnrollment()});
 // Keep keyboard focus inside the topmost dialog while it is open.
 document.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const activeDialog=enrollBackdrop.classList.contains('open')?enrollBackdrop.querySelector('[role=dialog]'):(backdrop.classList.contains('open')?backdrop.querySelector('[role=dialog]'):null);if(!activeDialog)return;const items=[...activeDialog.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])')].filter(el=>el.offsetParent!==null);if(!items.length)return;const first=items[0],last=items[items.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}});
@@ -89,7 +84,7 @@ document.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const activeDial
 
 
 
-// Trial bookings are handled by the Cal.com embed below.
+// Las reservas se gestionan en la agenda propia de KUBIQ.
 
     // Accessible review carousel: arrow controls, scroll counter, touch/trackpad support.
     (() => {
@@ -197,17 +192,6 @@ document.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const activeDial
       });
     })();
 
-
-    // Newsletter request: opens WhatsApp so the team can confirm and add the contact manually.
-    const newsletterForm = document.getElementById('newsletterForm');
-    newsletterForm?.addEventListener('submit', event => {
-      event.preventDefault();
-      const email = document.getElementById('newsletterEmail').value.trim();
-      if (!email || !document.getElementById('newsletterConsent').checked) return;
-      const message = `Hola KUBIQ ACADEMY. Quiero solicitar mi suscripción a novedades y promociones. Mi correo es: ${email}. Acepto recibir comunicaciones y puedo solicitar la baja cuando quiera.`;
-      window.open('https://wa.me/593984538209?text=' + encodeURIComponent(message), '_blank', 'noopener');
-      document.getElementById('newsletterStatus').textContent = 'Se abrió WhatsApp para confirmar tu solicitud. La suscripción se completará cuando el equipo registre tu correo.';
-    });
 
     const observer = ('IntersectionObserver' in window) ? new IntersectionObserver(entries => {
       entries.forEach(entry => {

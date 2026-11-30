@@ -35,8 +35,8 @@ los programas y niveles sigue el orden del catálogo. Los datos rápidos con
    de estilos y comportamiento de cada programa. Los bloques compartidos están
    en `_fuente/componentes/`. Conserva los marcadores de la cabecera.
 3. Ejecuta los mismos comandos. El sitio genera `programas/<id>/index.html`,
-   los enlaces del catálogo y la entrada en el mapa del sitio. Revisa el texto
-   del enlace de WhatsApp en la portada si prefieres mostrar el nombre comercial.
+   los enlaces del catálogo y la entrada en el mapa del sitio. Revisa los textos
+   de contacto y matrícula.
    La misión de Inicio se genera automáticamente. Puedes personalizarla con
    el objeto `mision` del programa. Las recomendaciones del cuestionario se editan
    en `scripts/kubiq-interactions.js`.
@@ -44,3 +44,11 @@ los programas y niveles sigue el orden del catálogo. Los datos rápidos con
 Edita los archivos de `_fuente/` para cambiar las páginas generadas.
 `--verificar` comprueba que la salida coincide con la fuente. La generación
 funciona sin instalar dependencias ni conectarse a Internet.
+
+Los horarios tentativos de cursos se mantienen en `horarios.json`. El generador los aplica a Inicio, los formularios de programa y los dos archivos de consulta pública. La disponibilidad de reservas se administra desde la agenda propia de KUBIQ Gestión.
+
+Para preparar una carpeta pública limpia, ejecuta
+`node _fuente/exportar.mjs <carpeta-nueva>` después de regenerar. La
+exportación verifica la versión y copia únicamente las páginas del catálogo y
+los recursos que utiliza el sitio. Mantén fuentes, auditoría y servicio de
+correo fuera de la carpeta de publicación.

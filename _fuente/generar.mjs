@@ -39,6 +39,10 @@ const escapeFields = fields => Object.fromEntries(
   Object.entries(fields).map(([key, value]) => [key, html(value)]),
 );
 
+const schedule = JSON.parse(read('horarios.json'));
+const scheduleHtml = escapeFields(schedule);
+
+
 function list(items, extraClass = '') {
   return items.map((text, index) =>
     `<li${index >= 2 ? extraClass : ''}>${html(text)}</li>`,
@@ -79,6 +83,7 @@ function validate() {
 validate();
 const catalog = [];
 const missions = [];
+const recommendations = [];
 const ageGroups = [
   {min: 8, max: 10, cards: []},
   {min: 11, max: 12, cards: []},
@@ -115,6 +120,16 @@ for (const program of programs) {
       throw new Error(`Revisa el rango de edades de ${course.id}: ${course.edad}`);
     }
     const [, min, max] = ageRange.map(Number);
+    if (course.disponible !== false) {
+      recommendations.push({
+        program: program.id, programName: program.nombre,
+        title: course.titulo, level: course.nivel, min, max, href,
+        image: course.imagen, description: course.ficha.aprendizaje,
+        requirements: course.ficha.requisitos,
+        eligibility: course.recomendacion ??
+          (course.nivel.toLowerCase() === 'nivel inicial' ? 'initial' : 'placement'),
+      });
+    }
     for (const group of ageGroups) {
       if (min <= group.max && max >= group.min) {
         group.cards.push(render('tarjeta-edad.html', values));
@@ -168,6 +183,7 @@ for (const program of programs) {
     seo,
     estilosCabecera: fill(fragment(program, 'cabecera'), escapeFields({
       tituloSocial: program.seo.tituloSocial, descripcionSocial: program.seo.descripcionSocial, url: site + route,
+      imagenSocial: new URL(program.seo.imagenSocial ?? program.portada.imagen.slice('../../'.length), site).href,
     })),
     hero: render('portada.html', escapeFields({...program.portada, id: program.id})),
     habilidades: fragment(program, 'habilidades'),
@@ -180,7 +196,7 @@ for (const program of programs) {
       'Cada estudiante avanza desde sus conocimientos e intereses. Te orientamos para elegir el nivel adecuado antes de la matrícula.',
     niveles: levelCards.join(''),
     datosRapidos: `<div class="facts">${facts.join('')}</div>`,
-    matricula: render('matricula.html', {opciones: options.join('')}),
+    matricula: render('matricula.html', {...scheduleHtml, opciones: options.join('')}),
     preguntas: fragment(program, 'preguntas'),
     llamadaAccion: render('llamada-accion.html', {titulo: html(program.llamadaAccion)}),
     cierre: fragment(program, 'cierre'),
@@ -188,11 +204,13 @@ for (const program of programs) {
   sitemap.push(`  <url><loc>${site + route}</loc><priority>${html(program.sitemapPrioridad)}</priority></url>`);
 }
 outputs.set('index.html', render('inicio.html', {
+  ...scheduleHtml,
   introduccionCatalogo: programs.length === 3 && levelCount === 6 ?
     'Tres rutas creativas. Seis niveles para empezar y avanzar.' :
     `${programs.length} rutas creativas · ${levelCount} niveles para empezar y avanzar.`,
   catalogo: catalog.join('\n'),
   misiones: missions.join('\n'),
+  datosRecomendador: JSON.stringify(recommendations).replaceAll('<', '\\u003c'),
   guiaEdad: ageGroups.map(({min, max, cards}) => render('grupo-edad.html', {
     rango: `${min}–${max} años`,
     texto: cards.length === 1 ? '1 curso recomendado' : `${cards.length} cursos recomendados`,
@@ -202,6 +220,19 @@ outputs.set('index.html', render('inicio.html', {
 }));
 outputs.set('scripts/main.js', render('main.js', {datosModal: JSON.stringify(modal, null, 2)}));
 outputs.set('sitemap.xml', render('sitemap.xml', {programas: sitemap.join('\n')}));
+const publicCatalog = {
+  ...schedule,
+  filasCursos: programs.flatMap(program => program.niveles.map(course =>
+    `| ${course.titulo} | ${course.edad.replace(' a ', '–')} | ${course.minutos} minutos | ${course.sesiones} |`,
+  )).join('\n'),
+  enlacesCursos: programs.map(program =>
+    `- Programas de ${program.nombre}: ${site}programas/${program.id}/`,
+  ).join('\n'),
+};
+for (const file of ['llms.txt', 'llms-full.txt']) {
+  outputs.set(file, render(file, publicCatalog));
+}
+
 
 for (const [path, content] of outputs) {
   const target = root + path;

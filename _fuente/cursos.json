@@ -8,7 +8,8 @@
       "nombre": "Programas de Scratch | KUBIQ ACADEMY",
       "descripcion": "Aprende programación visual con Scratch en clases online en vivo. Programas inicial y avanzado para crear historias, animaciones y videojuegos.",
       "tituloSocial": "Programación con Scratch | KUBIQ ACADEMY",
-      "descripcionSocial": "Dos niveles para aprender lógica, secuencias, eventos y creación de videojuegos con Scratch."
+      "descripcionSocial": "Dos niveles para aprender lógica, secuencias, eventos y creación de videojuegos con Scratch.",
+      "imagenSocial": "imagenes/scratch-historias-v154.jpeg"
     },
     "datosRapidos": [
       {
@@ -150,7 +151,8 @@
       "nombre": "Programas de Roblox Studio | KUBIQ ACADEMY",
       "descripcion": "Aprende a crear mundos y experiencias interactivas con Roblox Studio. Clases online en vivo para estudiantes de 10 a 16 años, según nivel.",
       "tituloSocial": "Roblox Studio | Crea mundos y experiencias",
-      "descripcionSocial": "Programas inicial y avanzado de Roblox Studio con proyectos y acompañamiento docente."
+      "descripcionSocial": "Programas inicial y avanzado de Roblox Studio con proyectos y acompañamiento docente.",
+      "imagenSocial": "imagenes/roblox-ideas-reaccionan-v159.jpeg"
     },
     "datosRapidos": [
       {
@@ -292,7 +294,8 @@
       "nombre": "Programas de Python | KUBIQ ACADEMY",
       "descripcion": "Aprende Python desde cero o desarrolla habilidades de programación textual en clases online en vivo para jóvenes de 13 a 17 años.",
       "tituloSocial": "Aprende Python | KUBIQ ACADEMY",
-      "descripcionSocial": "Programas inicial y avanzado para aprender lógica, código y desarrollo de proyectos con Python."
+      "descripcionSocial": "Programas inicial y avanzado para aprender lógica, código y desarrollo de proyectos con Python.",
+      "imagenSocial": "imagenes/python-juegos-retos-v158.jpeg"
     },
     "datosRapidos": [
       {
@@ -306,7 +309,7 @@
         "sufijo": " minutos"
       },
       {
-        "valor": "4 a 8",
+        "valor": "Hasta 10",
         "etiqueta": "estudiantes por grupo"
       }
     ],
@@ -432,10 +435,11 @@
     "tituloPagina": "IA Exploradores e IA Creadores | KUBIQ ACADEMY",
     "seo": {
       "nombre": "Inteligencia Artificial | KUBIQ ACADEMY",
-      "descripcion": "Inteligencia artificial para niños y jóvenes. Empieza con IA Exploradores, de 9 a 12 años, y continúa con IA Creadores, de 13 a 17 años.",
+      "descripcion": "Inteligencia Artificial para niños y jóvenes. Empieza con IA Exploradores, de 9 a 12 años, y continúa con IA Creadores, de 13 a 17 años.",
       "tituloSocial": "IA Exploradores e IA Creadores | KUBIQ ACADEMY",
-      "descripcionSocial": "Inteligencia artificial para niños y jóvenes. Empieza con IA Exploradores, de 9 a 12 años, y continúa con IA Creadores, de 13 a 17 años.",
-      "nivel": "Inicial e intermedio–avanzado"
+      "descripcionSocial": "Inteligencia Artificial para niños y jóvenes. Empieza con IA Exploradores, de 9 a 12 años, y continúa con IA Creadores, de 13 a 17 años.",
+      "nivel": "Inicial e intermedio–avanzado",
+      "imagenSocial": "imagenes/ia-vista-social.jpg"
     },
     "datosRapidos": [
       {
@@ -447,13 +451,17 @@
         "dato": "minutos",
         "sufijo": " min",
         "etiqueta": "por clase"
+      },
+      {
+        "valor": "1 por semana",
+        "etiqueta": "sesión en vivo"
       }
     ],
     "llamadaAccion": "¿Listo para comenzar la ruta de Inteligencia Artificial?",
     "portada": {
       "etiqueta": "KUBIQ ACADEMY · INTELIGENCIA ARTIFICIAL",
-      "titulo": "De descubrir la inteligencia artificial a crear con ella.",
-      "descripcion": "Explora la inteligencia artificial a través de juegos, experimentos y proyectos. La ruta empieza con IA Exploradores, donde descubres cómo funcionan los sistemas inteligentes, y continúa con IA Creadores, donde diseñas, pruebas y mejoras tus propios prototipos.",
+      "titulo": "De descubrir la Inteligencia Artificial a crear con ella.",
+      "descripcion": "Explora la Inteligencia Artificial a través de juegos, experimentos y proyectos. La ruta empieza con IA Exploradores, donde descubres cómo funcionan los sistemas inteligentes, y continúa con IA Creadores, donde diseñas, pruebas y mejoras tus propios prototipos.",
       "alternativo": "El ajolote de KUBIQ representa la ruta de Inteligencia Artificial",
       "clase": "program-hero-image program-brand-logo-v83",
       "imagen": "../../imagenes/ia-portada.webp"
@@ -485,7 +493,7 @@
           "temas": [
             "Reconocimiento de imágenes, sonidos y patrones",
             "Experimentos con datos y entrenamiento de primeros modelos",
-            "Asistentes e inteligencia artificial generativa",
+            "Asistentes e Inteligencia Artificial generativa",
             "IA en videojuegos y sistemas de recomendación",
             "Pensamiento crítico, creatividad y responsabilidad digital",
             "Creación y presentación de un proyecto introductorio con IA"
@@ -496,7 +504,7 @@
           "topics": [
             "Reconocimiento de imágenes, sonidos y patrones",
             "Experimentos con datos y entrenamiento de primeros modelos",
-            "Asistentes e inteligencia artificial generativa",
+            "Asistentes e Inteligencia Artificial generativa",
             "IA en videojuegos y sistemas de recomendación",
             "Pensamiento crítico, creatividad y responsabilidad digital",
             "Creación y presentación de un proyecto introductorio con IA"
@@ -507,7 +515,7 @@
             "Pensamiento crítico",
             "Creatividad y revisión"
           ],
-          "project": "Creará y presentará un proyecto introductorio con inteligencia artificial.",
+          "project": "Creará y presentará un proyecto introductorio con Inteligencia Artificial.",
           "prerequisites": "No requiere conocimientos previos de programación."
         }
       },
@@ -562,7 +570,8 @@
           ],
           "project": "Construirá y presentará un prototipo inteligente propio.",
           "prerequisites": "Haber aprobado IA Exploradores. No es obligatorio conocer Python."
-        }
+        },
+        "recomendacion": "exploradores"
       }
     ],
     "mision": {

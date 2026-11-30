@@ -129,11 +129,11 @@ footer .wrap .footer-privacy-link{margin-left:0}
 .family-section-heading h2,.family-takeaway h2,.family-final-cta h2{margin:12px 0;color:#0b1b4d;font-size:clamp(29px,4vw,43px);line-height:1.14}
 .family-section-heading>p{max-width:690px;margin:0 auto;color:#64718f;font-size:15px;line-height:1.7}
 .family-discover{background:linear-gradient(180deg,#fff,#f8faff)}
-.family-discover-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.family-discover-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .family-discover-card{overflow:hidden;border:1px solid #e0e8fa;border-radius:22px;background:#fff;box-shadow:0 14px 36px rgba(11,27,77,.07)}
-.family-card-image{height:210px;overflow:hidden;background:#eef3ff}
-.family-card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.family-discover-card:hover .family-card-image img{transform:scale(1.035)}
+.family-card-image{height:auto;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,#f1f4ff,#ebe7fc)}
+.family-card-image img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transition:transform .35s}
+.family-discover-card:hover .family-card-image img{transform:none}
 .family-card-body{padding:22px 22px 24px}
 .family-course-label{display:inline-flex;padding:6px 10px;border-radius:999px;font-size:10px;font-weight:900;letter-spacing:.1em}
 .scratch-label{background:#e6faff;color:#0085aa}.roblox-label{background:#f0ebff;color:#6440d5}.python-label{background:#fff5d9;color:#8a6200}
@@ -180,7 +180,7 @@ footer .wrap .footer-privacy-link{margin-left:0}
  .family-hero-grid{grid-template-columns:1fr 0.85fr;gap:28px}
  .family-steps-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .family-takeaway-grid{gap:35px}
- .family-card-image{height:175px}
+ .family-card-image{height:auto;aspect-ratio:4/3}
 }
 @media(max-width:700px){
  .family-page .wrap{width:calc(100% - 36px)}
@@ -201,7 +201,7 @@ footer .wrap .footer-privacy-link{margin-left:0}
  .family-section-heading>p{font-size:14px}
  .family-discover-grid{grid-template-columns:1fr;gap:15px}
  .family-discover-card{display:grid;grid-template-columns:112px minmax(0,1fr);min-height:148px}
- .family-card-image{height:100%;min-height:148px}
+ .family-card-image{height:100%;min-height:148px;aspect-ratio:auto}
  .family-card-body{padding:14px 14px 15px}
  .family-card-body h3{font-size:15px;margin:8px 0 5px}
  .family-card-body p{font-size:12px;line-height:1.55}
@@ -238,24 +238,27 @@ footer .wrap .footer-privacy-link{margin-left:0}
 <meta property="og:title" content="Descubre KUBIQ Family Experience"/>
 <meta property="og:description" content="Una primera experiencia para conocer las clases online en vivo, la metodología y los proyectos de KUBIQ ACADEMY."/>
 <meta property="og:url" content="https://vanesalazarp17.github.io/kubiq/experiencia.html"/>
+<meta property="og:image" content="https://vanesalazarp17.github.io/kubiq/imagenes/family-experience-familia-real.jpg"/>
+<meta name="twitter:image" content="https://vanesalazarp17.github.io/kubiq/imagenes/family-experience-familia-real.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Descubre KUBIQ Family Experience"/>
 <meta name="twitter:description" content="Una primera experiencia para conocer las clases online en vivo, la metodología y los proyectos de KUBIQ ACADEMY."/>
 <link rel="canonical" href="https://vanesalazarp17.github.io/kubiq/experiencia.html"/>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"KUBIQ Family Experience | Sesión introductoria de programación","description":"Conoce KUBIQ Family Experience: una sesión introductoria online de 30 minutos para que estudiantes y familias descubran cómo aprendemos programación creando proyectos.","url":"https://vanesalazarp17.github.io/kubiq/experiencia.html","inLanguage":"es","isPartOf":{"@type":"WebSite","name":"KUBIQ ACADEMY","url":"https://vanesalazarp17.github.io/kubiq/"}}</script>
-</head><body><header><div class="wrap nav"><a href="index.html"><img class="logo" src="imagenes/kubiq-logo-header.png" alt="KUBIQ ACADEMY"></a><nav class="subnav"><a href="index.html#cursos">Programas</a></nav><a class="back" href="index.html#cursos">← Volver a KUBIQ</a></div></header><main class="family-page">
+<style>.ia-label{background:#e7f4ef;color:#126a49}@media(min-width:761px) and (max-width:1100px){.family-discover-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
+<link rel="stylesheet" href="scripts/footer-privacy.css"></head><body><header><div class="wrap nav"><a href="index.html"><img class="logo" src="imagenes/kubiq-logo-header.png" alt="KUBIQ ACADEMY"></a><nav class="subnav"><a href="index.html#cursos">Programas</a></nav><a class="back" href="index.html#cursos">← Volver a KUBIQ</a></div></header><main class="family-page">
 <section class="family-hero">
   <div class="wrap family-hero-grid">
     <div class="family-hero-copy">
       <span class="family-eyebrow">KUBIQ FAMILY EXPERIENCE · 30 MINUTOS · GRATUITA</span>
       <h1>No imagines lo que podría crear. <em>¡Deja que lo descubra!</em></h1>
-      <p>Una experiencia online para que tu hijo explore la programación, pruebe un reto creativo y descubra todo lo que puede construir con tecnología. Mientras tanto, tú conocerás cómo aprende KUBIQ y qué programa puede ser adecuado para él.</p>
+      <p>Una experiencia online para que tu hijo explore la programación, pruebe un reto creativo y descubra todo lo que puede construir con tecnología. Después, conversaremos contigo durante 15 minutos sobre el programa, los precios y próximos pasos. Es indispensable que un representante participe.</p>
       <div class="family-hero-actions">
-        <a class="family-btn family-btn-primary" href="https://cal.com/kubiqacademy/30min" target="_blank" rel="noopener">Reservar mi experiencia gratuita <span aria-hidden="true">↗</span></a>
+        <a class="family-btn family-btn-primary" href="reservas.html?tipo=experiencia" data-booking="experiencia" target="_blank" rel="noopener">Reservar mi experiencia gratuita <span aria-hidden="true">↗</span></a>
         <a class="family-btn family-btn-secondary" href="#que-descubrira">Descubrir la experiencia</a>
       </div>
       <ul class="family-hero-facts" aria-label="Características de la experiencia">
-        <li><strong>30 min</strong><span>de exploración</span></li>
+        <li><strong>30 min</strong><span>de clase</span></li>
         <li><strong>Online</strong><span>en vivo</span></li>
         <li><strong>Sin costo</strong><span>y sin compromiso</span></li>
       </ul>
@@ -272,20 +275,24 @@ footer .wrap .footer-privacy-link{margin-left:0}
     <div class="family-section-heading">
       <span class="family-kicker">UNA EXPERIENCIA, MUCHAS POSIBILIDADES</span>
       <h2>¿Qué puede descubrir tu hijo?</h2>
-      <p>La actividad se elige según su edad, intereses y experiencia. No necesita conocimientos previos y no tiene que realizar las tres actividades.</p>
+      <p>La actividad se elige según su edad, intereses y experiencia. No necesita conocimientos previos y solo realizará una actividad adaptada a su perfil.</p>
     </div>
     <div class="family-discover-grid">
       <article class="family-discover-card">
-        <div class="family-card-image"><img src="imagenes/family-experience-scratch-real.jpg" alt="Imagen ilustrativa de una niña explorando programación visual" loading="lazy"></div>
+        <div class="family-card-image"><img src="imagenes/family-experience-scratch-v2.jpg" alt="Imagen ilustrativa de un niño y su representante explorando programación visual" loading="lazy"></div>
         <div class="family-card-body"><span class="family-course-label scratch-label">SCRATCH</span><h3>Crea una historia o videojuego</h3><p>Descubre cómo dar vida a personajes, animaciones e ideas usando bloques de programación.</p></div>
       </article>
       <article class="family-discover-card">
-        <div class="family-card-image"><img src="imagenes/family-experience-roblox-real.jpg" alt="Imagen ilustrativa de un niño aprendiendo con una computadora" loading="lazy"></div>
+        <div class="family-card-image"><img src="imagenes/family-experience-roblox-v2.jpg" alt="Imagen ilustrativa de una niña y su representante construyendo un mundo 3D" loading="lazy"></div>
         <div class="family-card-body"><span class="family-course-label roblox-label">ROBLOX STUDIO</span><h3>Explora un mundo en 3D</h3><p>Conoce cómo se construyen escenarios, objetos y experiencias interactivas.</p></div>
       </article>
       <article class="family-discover-card">
-        <div class="family-card-image"><img src="imagenes/family-experience-python-real.jpg" alt="Imagen ilustrativa de una niña y su padre explorando tecnología" loading="lazy"></div>
+        <div class="family-card-image"><img src="imagenes/family-experience-python-v2.jpg" alt="Imagen ilustrativa de un adolescente y su representante explorando código Python" loading="lazy"></div>
         <div class="family-card-body"><span class="family-course-label python-label">PYTHON</span><h3>Convierte instrucciones en soluciones</h3><p>Explora cómo escribir instrucciones sencillas para resolver retos paso a paso.</p></div>
+      </article>
+      <article class="family-discover-card">
+        <div class="family-card-image"><img src="imagenes/family-experience-ia-real.jpg" alt="Imagen ilustrativa de una niña y su representante explorando un clasificador de imágenes con Inteligencia Artificial" loading="lazy"></div>
+        <div class="family-card-body"><span class="family-course-label ia-label">INTELIGENCIA ARTIFICIAL</span><h3>Descubre cómo aprende la IA</h3><p>Explora cómo una máquina reconoce patrones y aprende con ejemplos. Conoce las rutas IA Exploradores e IA Creadores.</p></div>
       </article>
     </div>
   </div>
@@ -300,9 +307,9 @@ footer .wrap .footer-privacy-link{margin-left:0}
     </div>
     <div class="family-steps-grid">
       <article class="family-step"><span class="family-step-number">1</span><h3>Conocemos sus intereses</h3><p>Conversamos sobre su edad, experiencia y aquello que le gustaría crear.</p></article>
-      <article class="family-step"><span class="family-step-number">2</span><h3>Prueba un reto creativo</h3><p>Participa en una actividad introductoria de Scratch, Roblox Studio o Python, elegida para él.</p></article>
+      <article class="family-step"><span class="family-step-number">2</span><h3>Prueba un reto creativo</h3><p>Participa en una actividad introductoria de Scratch, Roblox Studio, Python o Inteligencia Artificial, elegida para él.</p></article>
       <article class="family-step"><span class="family-step-number">3</span><h3>Descubre lo que puede hacer</h3><p>Relacionamos la actividad con ideas de programación, pensamiento lógico y creación digital.</p></article>
-      <article class="family-step"><span class="family-step-number">4</span><h3>Orientamos a la familia</h3><p>Conversamos sobre el nivel y programa adecuados, la metodología, los horarios y las dudas que tengan.</p></article>
+      <article class="family-step"><span class="family-step-number">4</span><h3>Orientamos a la familia</h3><p>Durante 15 minutos adicionales conversamos con el representante sobre el programa, horarios, precios y matrícula. Su presencia es indispensable.</p></article>
     </div>
   </div>
 </section>
@@ -346,7 +353,7 @@ footer .wrap .footer-privacy-link{margin-left:0}
       <p>Lo esencial para que tu familia participe con tranquilidad.</p>
     </div>
     <div class="family-faq-list">
-      <details><summary>¿La Family Experience tiene algún costo?</summary><p>No. Es una experiencia introductoria gratuita de 30 minutos para que el estudiante explore una actividad y la familia conozca KUBIQ.</p></details>
+      <details><summary>¿La Family Experience tiene algún costo?</summary><p>No. Es una clase introductoria gratuita de 30 minutos, seguida de 15 minutos de orientación para la familia. La presencia del representante es indispensable.</p></details>
       <details><summary>¿Mi hijo necesita saber programar?</summary><p>No necesita experiencia previa. La actividad se elige según su edad, intereses y punto de partida.</p></details>
       <details><summary>¿Qué necesita para participar?</summary><p>Una computadora con conexión a internet. Antes de la sesión compartiremos cualquier indicación necesaria para realizar la actividad.</p></details>
       <details><summary>¿Puedo acompañarlo durante la experiencia?</summary><p>¡Por supuesto! La participación del padre, madre o representante es bienvenida, especialmente para conocer la propuesta y resolver dudas.</p></details>
@@ -357,11 +364,11 @@ footer .wrap .footer-privacy-link{margin-left:0}
 
 <section class="family-final-cta">
   <div class="wrap family-final-grid">
-    <div><span class="family-kicker">EL PRIMER PASO COMIENZA AQUÍ</span><h2>Las grandes ideas comienzan con una primera experiencia.</h2><p>Dale a tu hijo la oportunidad de descubrir lo que puede crear. En solo 30 minutos, puede comenzar una nueva aventura digital.</p><a class="family-btn family-btn-primary" href="https://cal.com/kubiqacademy/30min" target="_blank" rel="noopener">Quiero reservar mi Family Experience <span aria-hidden="true">↗</span></a></div>
+    <div><span class="family-kicker">EL PRIMER PASO COMIENZA AQUÍ</span><h2>Las grandes ideas comienzan con una primera experiencia.</h2><p>Dale a tu hijo la oportunidad de descubrir lo que puede crear. En solo 30 minutos, puede comenzar una nueva aventura digital.</p><a class="family-btn family-btn-primary" href="reservas.html?tipo=experiencia" data-booking="experiencia" target="_blank" rel="noopener">Quiero reservar mi Family Experience <span aria-hidden="true">↗</span></a></div>
     <img src="imagenes/family-experience-aprendizaje-online.jpg" alt="Imagen ilustrativa de niños participando en aprendizaje tecnológico online" loading="lazy">
   </div>
 </section>
-</main><footer><div class="wrap">KUBIQ ACADEMY · Mentes que programan el futuro<div class="wrap experience-footer-inner"><a href="privacidad.html">Aviso de privacidad</a></div></footer><nav class="mobile-action-dock" aria-label="Acciones rápidas para móvil"><a href="index.html#cursos">Explorar cursos</a><a href="https://cal.com/kubiqacademy/30min" target="_blank" rel="noopener">Reservar experiencia</a></nav>
+</main><footer><div class="wrap"><span>KUBIQ ACADEMY · Mentes que programan el futuro</span><div class="experience-footer-inner"><a href="privacidad.html">Aviso de privacidad</a></div></div></footer><nav class="mobile-action-dock" aria-label="Acciones rápidas para móvil"><a href="index.html#cursos">Explorar cursos</a><a href="reservas.html?tipo=experiencia" data-booking="experiencia" target="_blank" rel="noopener">Reservar experiencia</a></nav>
 <script id="kubiq-v142-mobile-dock-behavior">(()=>{const d=document.querySelector('.mobile-action-dock');if(!d)return;const footer=document.querySelector('footer');if(footer&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>d.classList.toggle('is-hidden',es.some(e=>e.isIntersecting)),{threshold:.05});io.observe(footer)}document.addEventListener('focusin',e=>{if(e.target.matches('input,select,textarea'))document.body.classList.add('mobile-form-focus')});document.addEventListener('focusout',e=>{if(e.target.matches('input,select,textarea'))setTimeout(()=>{if(!document.activeElement.matches('input,select,textarea'))document.body.classList.remove('mobile-form-focus')},120)});})();</script>
 <style id="kubiq-v156-experience-button-and-number-fixes">
 .cta .btn,.hero .btn{text-decoration:none!important;text-align:center!important;display:flex!important;align-items:center!important;justify-content:center!important}
@@ -373,5 +380,6 @@ footer .wrap .footer-privacy-link{margin-left:0}
  .step-number,.step-card .number,.steps-grid .step-number{align-items:center!important;justify-content:center!important;text-align:center!important}
 }
 </style>
+<script defer src="scripts/agenda-kubiq.js?v=3"></script>
 </body>
 </html>

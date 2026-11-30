@@ -1,0 +1,70 @@
+# KUBIQ ACADEMY
+
+> KUBIQ ACADEMY es una academia online de programación y tecnología para niños y jóvenes de 8 a 17 años. Su propuesta combina clases online en vivo, grupos pequeños, acompañamiento docente y aprendizaje práctico mediante proyectos. Lema de marca: “Mentes que programan el futuro”.
+
+## Información esencial
+- Marca: KUBIQ ACADEMY.
+- Sitio oficial: https://vanesalazarp17.github.io/kubiq/
+- Idioma principal: español.
+- Mercado inicial: Ecuador; propuesta online para familias de Latinoamérica.
+- Público: niños y jóvenes de 8 a 17 años, además de familias, escuelas y colegios.
+- Modalidad: clases online en vivo.
+- Tamaño de grupo: Hasta 10 estudiantes.
+- Frecuencia regular: una clase por semana.
+- Horarios tentativos ({{etiquetaZona}}): lunes a viernes, {{entreSemana}}. Sábados y domingos, {{finDeSemana}}. Los horarios exactos se confirman al coordinar el grupo.
+- Modalidad intensiva: posibilidad de dos clases por semana, únicamente si existe disponibilidad y se confirma al coordinar.
+- Los programas se contratan por programa, no como mensualidad.
+- No publicar ni inferir precios: las familias reciben orientación sobre el programa y el proceso de inscripción.
+- Las edades recomendadas orientan la elección; la asignación también considera experiencia previa, intereses y autonomía digital.
+- Los niveles avanzados pueden requerir conocimientos previos o una evaluación de nivel.
+
+## Catálogo oficial de programas
+| Programa | Edad recomendada | Duración de cada clase | Número de clases |
+|---|---:|---:|---:|
+{{filasCursos}}
+
+## Áreas de aprendizaje
+### Scratch
+Programación visual por bloques, pensamiento lógico, secuencias, eventos, animación, narrativas interactivas y creación de videojuegos.
+
+### Roblox Studio
+Diseño y construcción de escenarios y experiencias 3D. El nivel avanzado profundiza en interacciones y scripting según los objetivos del programa.
+
+### Python
+Fundamentos de programación textual, variables, tipos de datos, condicionales, ciclos, funciones, resolución de problemas, depuración y proyectos.
+
+### Inteligencia Artificial
+IA Exploradores introduce datos, patrones y modelos sencillos. IA Creadores continúa con prototipos y requiere haber aprobado IA Exploradores.
+
+## Metodología y experiencia
+- Clases sincrónicas online con docente.
+- Grupos reducidos de hasta 10 estudiantes.
+- Aprendizaje basado en retos y proyectos.
+- Acompañamiento para resolver dudas, probar ideas y mejorar creaciones.
+- Certificados de participación o finalización según las condiciones del programa.
+- La sesión introductoria KUBIQ Family Experience incluye 30 minutos de clase gratuita y 15 minutos de conversación con el representante, cuya presencia es indispensable.
+
+## KUBIQ Family Experience
+Clase introductoria online de 30 minutos y 15 minutos adicionales de orientación a la familia. Reserva: https://vanesalazarp17.github.io/kubiq/reservas.html?tipo=experiencia
+
+## Programas para instituciones
+KUBIQ ACADEMY ofrece conversaciones y propuestas para escuelas y colegios relacionadas con programación, creación digital, talleres tecnológicos y formación docente. Las propuestas se definen de acuerdo con objetivos educativos, edades, tamaño del grupo, calendario y disponibilidad. Las tarifas preferenciales institucionales se consideran para grupos de más de 40 estudiantes.
+
+## Navegación del sitio
+- Inicio y catálogo: https://vanesalazarp17.github.io/kubiq/
+- Catálogo de cursos: https://vanesalazarp17.github.io/kubiq/#cursos
+{{enlacesCursos}}
+- KUBIQ Family Experience: https://vanesalazarp17.github.io/kubiq/experiencia.html
+- KUBIQ Progress: https://vanesalazarp17.github.io/kubiq/kubiq-progress.html
+- Programas para escuelas: https://vanesalazarp17.github.io/kubiq/escuelas.html
+- Aviso de privacidad: https://vanesalazarp17.github.io/kubiq/privacidad.html
+
+## Contacto
+- Sesión introductoria: https://vanesalazarp17.github.io/kubiq/reservas.html?tipo=experiencia
+- Para consultas institucionales y familiares, utilizar los formularios y canales publicados en el sitio oficial.
+- No asumir que existe una sede física abierta al público.
+
+## Marca
+- Nombre: KUBIQ ACADEMY.
+- Lema: “Mentes que programan el futuro”.
+- Identidad visual: navy #0B1B4D, cian #00C8FF, violeta #7B4DFF, lavanda #E9E6FF y blanco.
