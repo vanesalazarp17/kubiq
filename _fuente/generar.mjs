@@ -41,6 +41,20 @@ const escapeFields = fields => Object.fromEntries(
 
 const schedule = JSON.parse(read('horarios.json'));
 const scheduleHtml = escapeFields(schedule);
+const phoneCountries = [
+  ['🇪🇨 Ecuador', '+593'], ['🇨🇴 Colombia', '+57'], ['🇵🇪 Perú', '+51'],
+  ['🇲🇽 México', '+52'], ['🇨🇱 Chile', '+56'], ['🇦🇷 Argentina', '+54'],
+  ['🇺🇸 Estados Unidos', '+1'], ['🇨🇦 Canadá', '+1'], ['🇪🇸 España', '+34'],
+  ['🇧🇴 Bolivia', '+591'], ['🇧🇷 Brasil', '+55'], ['🇨🇷 Costa Rica', '+506'],
+  ['🇩🇴 República Dominicana', '+1'], ['🇸🇻 El Salvador', '+503'],
+  ['🇬🇹 Guatemala', '+502'], ['🇭🇳 Honduras', '+504'], ['🇳🇮 Nicaragua', '+505'],
+  ['🇵🇦 Panamá', '+507'], ['🇵🇾 Paraguay', '+595'], ['🇺🇾 Uruguay', '+598'],
+  ['🇻🇪 Venezuela', '+58'], ['🇵🇷 Puerto Rico', '+1'], ['🇵🇹 Portugal', '+351'],
+  ['🇬🇧 Reino Unido', '+44'], ['🇫🇷 Francia', '+33'], ['🇩🇪 Alemania', '+49'],
+  ['🇮🇹 Italia', '+39'], ['🌐 Otro país (número internacional)', 'otro'],
+];
+const prefijosTelefono = phoneCountries.map(([name, prefix], i) =>
+  `<option value="${html(prefix)}"${i===0?' selected':''}>${html(name)}${prefix==='otro'?'':' · '+html(prefix)}</option>`).join('');
 
 
 function list(items, extraClass = '') {
@@ -196,7 +210,7 @@ for (const program of programs) {
       'Cada estudiante avanza desde sus conocimientos e intereses. Te orientamos para elegir el nivel adecuado antes de la matrícula.',
     niveles: levelCards.join(''),
     datosRapidos: `<div class="facts">${facts.join('')}</div>`,
-    matricula: render('matricula.html', {...scheduleHtml, opciones: options.join('')}),
+    matricula: render('matricula.html', {...scheduleHtml, prefijosTelefono, opciones: options.join('')}),
     preguntas: fragment(program, 'preguntas'),
     llamadaAccion: render('llamada-accion.html', {titulo: html(program.llamadaAccion)}),
     cierre: fragment(program, 'cierre'),
@@ -204,7 +218,7 @@ for (const program of programs) {
   sitemap.push(`  <url><loc>${site + route}</loc><priority>${html(program.sitemapPrioridad)}</priority></url>`);
 }
 outputs.set('index.html', render('inicio.html', {
-  ...scheduleHtml,
+  ...scheduleHtml, prefijosTelefono,
   introduccionCatalogo: programs.length === 3 && levelCount === 6 ?
     'Tres rutas creativas. Seis niveles para empezar y avanzar.' :
     `${programs.length} rutas creativas · ${levelCount} niveles para empezar y avanzar.`,

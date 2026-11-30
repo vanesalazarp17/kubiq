@@ -32,11 +32,41 @@
     if (localIntake && form.id === 'programEnrollForm') button.textContent = 'Solicitar matrícula';
     else if (endpoint || (localIntake && ['enrollForm','institutionForm'].includes(form.id))) button.textContent = 'Enviar solicitud';
 
+    const prefix = form.elements.namedItem('prefijo');
+    const phone = form.elements.namedItem('teléfono');
+    const internationalPhone = () => {
+      if (!prefix || !phone) return '';
+      let digits = phone.value.trim().replace(/[\s().-]/g, '');
+      if (digits.startsWith('00')) digits = '+' + digits.slice(2);
+      if (!digits.startsWith('+') && prefix.value !== 'otro') {
+        if (prefix.value === '+593' && /^09\d{8}$/.test(digits)) digits = digits.slice(1);
+        if (prefix.value === '+593' && /^5939\d{8}$/.test(digits)) digits = '+' + digits;
+        else digits = prefix.value + digits;
+      }
+      return /^\+[1-9]\d{6,14}$/.test(digits) && (prefix.value === 'otro' || digits.startsWith(prefix.value)) ? digits : '';
+    };
+    if (prefix && phone) {
+      const clearError = () => phone.setCustomValidity('');
+      phone.addEventListener('input', clearError);
+      prefix.addEventListener('change', () => {
+        clearError();
+        phone.placeholder = prefix.value === 'otro' ? '+ código de país y número' : 'Número sin prefijo';
+      });
+    }
     form.addEventListener('submit', async event => {
       event.preventDefault();
       if (!form.reportValidity()) return;
 
       const data = new FormData(form);
+      if (prefix && phone) {
+        const fullPhone = internationalPhone();
+        if (!fullPhone) {
+          phone.setCustomValidity('Selecciona el prefijo correcto e introduce un número de WhatsApp válido.');
+          phone.reportValidity();
+          return;
+        }
+        data.set('teléfono', fullPhone);
+      }
       if (!data.has('consentimiento')) return;
       const status = form.querySelector('[data-email-status]');
       if (endpoint && !(localIntake && ['enrollForm','programEnrollForm','institutionForm'].includes(form.id))) {

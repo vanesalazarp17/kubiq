@@ -2,7 +2,7 @@
   "entreSemana": "De 14:00 a 19:00",
   "finDeSemana": "De 08:00 a 19:00",
   "zonaHoraria": "America/Guayaquil",
-  "etiquetaZona": "Hora de Ecuador continental (UTC−5)",
+  "etiquetaZona": "Zona horaria: UTC−5",
   "inicioEntreSemana": "14:00",
   "inicioFinDeSemana": "08:00",
   "cierre": "19:00"

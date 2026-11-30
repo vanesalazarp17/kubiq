@@ -11,7 +11,7 @@
 - Modalidad: clases online en vivo.
 - Tamaño de grupo: Hasta 10 estudiantes.
 - Frecuencia regular: una clase por semana.
-- Horarios tentativos (Hora de Ecuador continental (UTC−5)): lunes a viernes, De 14:00 a 19:00. Sábados y domingos, De 08:00 a 19:00. Los horarios exactos se confirman al coordinar el grupo.
+- Horarios tentativos (Zona horaria: UTC−5): lunes a viernes, De 14:00 a 19:00. Sábados y domingos, De 08:00 a 19:00. Los horarios exactos se confirman al coordinar el grupo.
 - Modalidad intensiva: posibilidad de dos clases por semana, únicamente si existe disponibilidad y se confirma al coordinar.
 - Los programas se contratan por programa, no como mensualidad.
 - No publicar ni inferir precios: las familias reciben orientación sobre el programa y el proceso de inscripción.
